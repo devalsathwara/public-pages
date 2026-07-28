@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - Foldary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #F8FAFC;  /* slate-50  */
+      --surface:   #FFFFFF;
+      --sunken:    #F1F5F9;  /* slate-100 */
+      --border:    #E2E8F0;  /* slate-200 */
+      --text:      #334155;  /* slate-700 */
+      --heading:   #0F172A;  /* slate-900 */
+      --muted:     #64748B;  /* slate-500 */
+      --primary:   #6366F1;  /* indigo-500 */
+      --primary-d: #4F46E5;  /* indigo-600 */
+      --primary-t: rgba(99, 102, 241, 0.10);
+      --success:   #16A34A;
+      --success-t: rgba(34, 197, 94, 0.10);
+      --warning:   #EA580C;
+      --warning-t: rgba(249, 115, 22, 0.10);
+      --font: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+              "Helvetica Neue", Arial, sans-serif;
+    }
+
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 0 16px 80px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── Header ─────────────────────────────────────────────── */
+    header {
+      background: linear-gradient(135deg, #4F46E5 0%, #6366F1 55%, #818CF8 100%);
+      margin: 0 -16px;
+      padding: 56px 24px 48px;
+      text-align: center;
+      color: #fff;
+    }
+    header .app-icon {
+      width: 84px; height: 84px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 22px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+    header h1 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      margin-top: 8px;
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.98rem;
+      font-weight: 500;
+    }
+
+    /* ── Layout ─────────────────────────────────────────────── */
+    .container { max-width: 760px; margin: 0 auto; }
+
+    .badge {
+      display: inline-block;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 18px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 32px 0;
+    }
+
+    /* ── Sections ───────────────────────────────────────────── */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 30px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--heading);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    h2 .icon {
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+      background: var(--primary-t);
+    }
+
+    p  { color: var(--text); margin-bottom: 12px; font-size: 0.98rem; }
+    p:last-child { margin-bottom: 0; }
+    strong { color: var(--heading); font-weight: 600; }
+
+    ul, ol { padding-left: 22px; color: var(--text); font-size: 0.98rem; }
+    li { margin-bottom: 8px; }
+    li:last-child { margin-bottom: 0; }
+
+    a { color: var(--primary-d); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* ── Data table ─────────────────────────────────────────── */
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 8px; }
+    .data-table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .data-table th {
+      text-align: left;
+      padding: 11px 14px;
+      background: var(--sunken);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+    .data-table th:first-child { border-top-left-radius: 10px; }
+    .data-table th:last-child  { border-top-right-radius: 10px; }
+    .data-table td {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border);
+      color: var(--text);
+      vertical-align: top;
+    }
+
+    /* ── Permission chips ───────────────────────────────────── */
+    .permission-list { display: flex; flex-direction: column; gap: 14px; margin-top: 8px; }
+    .permission-item { display: flex; gap: 14px; align-items: flex-start; }
+    .perm-name {
+      background: var(--sunken);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 4px 10px;
+      font-family: "SF Mono", "Fira Code", ui-monospace, monospace;
+      font-size: 0.74rem;
+      color: var(--primary-d);
+      white-space: nowrap;
+      flex-shrink: 0;
+      margin-top: 2px;
+      line-height: 1.5;
+    }
+    .perm-desc { font-size: 0.92rem; color: var(--muted); }
+
+    /* ── Highlight box ──────────────────────────────────────── */
+    .highlight {
+      background: var(--success-t);
+      border: 1px solid rgba(34, 197, 94, 0.28);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin-bottom: 16px;
+      color: #15803D;
+      font-size: 0.92rem;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .highlight.orange {
+      background: var(--warning-t);
+      border-color: rgba(249, 115, 22, 0.28);
+      color: #C2410C;
+    }
+    .highlight strong { color: inherit; }
+    /* Two flex items only — a fixed icon and one flowing text block — so the
+       copy wraps normally instead of each run becoming its own narrow column. */
+    .highlight .hl-icon { flex-shrink: 0; line-height: 1.6; }
+    .highlight .hl-text { flex: 1; min-width: 0; }
+
+    /* ── Third-party card ───────────────────────────────────── */
+    .third-party { display: flex; flex-direction: column; gap: 12px; margin-top: 8px; }
+    .tp-item {
+      background: var(--sunken);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+    }
+    .tp-icon {
+      width: 42px; height: 42px;
+      border-radius: 11px;
+      background: var(--primary-t);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .tp-item h3 { font-size: 0.98rem; font-weight: 700; color: var(--heading); margin-bottom: 4px; }
+    .tp-item p  { font-size: 0.9rem; color: var(--muted); margin-bottom: 6px; }
+    .tp-item a  { font-size: 0.85rem; }
+
+    /* ── Contact ────────────────────────────────────────────── */
+    .contact-box {
+      background: var(--sunken);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 22px;
+      margin-top: 10px;
+    }
+    .contact-box p { margin-bottom: 4px; }
+
+    /* ── Footer ─────────────────────────────────────────────── */
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 500;
+      margin-top: 40px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 44px 20px 38px; }
+      header h1 { font-size: 1.7rem; }
+      section { padding: 22px 20px; }
+      h2 { font-size: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="app-icon">📄</div>
+  <h1>Privacy Policy</h1>
+  <p>Foldary — PDF Scanner &amp; Tools</p>
+</header>
+
+<div class="container">
+
+  <p class="badge">Last updated: July 28, 2026</p>
+
+  <!-- 1. Overview -->
+  <section>
+    <h2><span class="icon">👋</span> Overview</h2>
+    <p>
+      Foldary ("the app", "we", "our") is an offline-first document scanner and
+      PDF toolkit developed and maintained by <strong>TechItEasy</strong> ("the
+      developer"). This Privacy Policy explains what information the app
+      processes, how it is used, and your choices.
+    </p>
+    <div class="highlight">
+      <span class="hl-icon">✅</span>
+      <span class="hl-text"><strong>Short version:</strong> Your documents are
+      scanned, processed, and stored entirely <strong>on your device</strong>.
+      We do not run any developer-owned server, we do not require an account, and
+      we never upload your files. The free version shows ads through Google
+      AdMob, which uses standard advertising identifiers; upgrading to Foldary
+      Pro removes all ads.</span>
+    </div>
+    <p>By using Foldary, you agree to the practices described in this policy.</p>
+  </section>
+
+  <!-- 2. Information we collect -->
+  <section>
+    <h2><span class="icon">📋</span> Information We Process</h2>
+    <p>
+      Foldary works with the content you create in the app. Everything below
+      stays on your device unless a row explicitly says otherwise.
+    </p>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Data type</th>
+            <th>What it includes</th>
+            <th>Where it's stored</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Documents &amp; pages</strong></td>
+            <td>Scanned, imported, or created images and PDFs and their page images</td>
+            <td>On device (app-private storage)</td>
+          </tr>
+          <tr>
+            <td><strong>Document details</strong></td>
+            <td>Titles, folders, tags, notes, favourites, and detected document type</td>
+            <td>On device (local storage)</td>
+          </tr>
+          <tr>
+            <td><strong>Extracted text (OCR)</strong></td>
+            <td>Text recognised from your documents so you can search them in-app</td>
+            <td>On device (local index)</td>
+          </tr>
+          <tr>
+            <td><strong>App-lock credential</strong></td>
+            <td>A salted SHA-256 <em>hash</em> of your 4-digit PIN — never the PIN itself</td>
+            <td>On device (local storage)</td>
+          </tr>
+          <tr>
+            <td><strong>App settings</strong></td>
+            <td>Theme, default page size / quality / scan filter, and preferences</td>
+            <td>On device (local storage)</td>
+          </tr>
+          <tr>
+            <td><strong>Advertising &amp; usage data</strong></td>
+            <td>Advertising ID plus app-interaction / diagnostic data used to serve ads — only while ads are shown (i.e. not Pro)</td>
+            <td>Processed by Google AdMob (see Third-Party Services)</td>
+          </tr>
+          <tr>
+            <td><strong>Purchase status</strong></td>
+            <td>Whether you own a Foldary Pro plan (entitlement only — no card or payment details)</td>
+            <td>Google Play Billing + a local flag</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:16px;">
+      We do <strong>not</strong> collect: your name, email address, phone
+      number, precise location, contacts, or any account credentials. Your
+      documents, scans, and their recognised text never leave your device
+      through Foldary.
+    </p>
+  </section>
+
+  <!-- 3. How we use data -->
+  <section>
+    <h2><span class="icon">⚙️</span> How We Use This Information</h2>
+    <ul>
+      <li><strong>Documents, details &amp; OCR text</strong> — shown to you in the library, viewer, and search, and used to run the PDF tools you choose. Processed entirely on your device.</li>
+      <li><strong>App-lock hash</strong> — used to verify your PIN locally when App Lock is enabled. Never transmitted anywhere.</li>
+      <li><strong>Advertising &amp; usage data</strong> — used by Google AdMob to serve and measure ads, only while you are on the free (non-Pro) version.</li>
+      <li><strong>Purchase status</strong> — used to unlock Foldary Pro and remove ads.</li>
+    </ul>
+  </section>
+
+  <!-- 4. On-device processing -->
+  <section>
+    <h2><span class="icon">📱</span> On-Device Processing (Google ML Kit)</h2>
+    <p>
+      Foldary's document scanning, text recognition (OCR), and barcode / QR
+      scanning use <strong>Google ML Kit</strong>, which runs on your device.
+      Your images and the recognised text are processed <strong>locally</strong>
+      and are not uploaded to Google for these features. ML Kit may download its
+      recognition models through Google Play services the first time a feature is
+      used.
+    </p>
+  </section>
+
+  <!-- 5. Data sharing -->
+  <section>
+    <h2><span class="icon">🔒</span> Data Sharing &amp; Disclosure</h2>
+    <div class="highlight">
+      <span class="hl-icon">✅</span>
+      <span class="hl-text">We do <strong>not</strong> sell, rent, or trade your
+      personal data, and we never share your documents, scans, or their text
+      with anyone.</span>
+    </div>
+    <p>The only information that leaves your device is:</p>
+    <ul>
+      <li>Advertising and diagnostic data handled by <strong>Google AdMob</strong> while ads are shown;</li>
+      <li>Purchase transactions handled by <strong>Google Play Billing</strong>;</li>
+      <li>Update checks handled by <strong>Google Play</strong>.</li>
+    </ul>
+    <p>
+      Each of these is governed by Google's own policies (linked below). We may
+      also disclose information if required to do so by law — but because we hold
+      no personal data on any server of our own, in practice there is nothing to
+      disclose.
+    </p>
+  </section>
+
+  <!-- 6. Third-party services -->
+  <section>
+    <h2><span class="icon">🔗</span> Third-Party Services</h2>
+    <p>Foldary integrates the following Google services, each governed by its own privacy policy:</p>
+    <div class="third-party">
+      <div class="tp-item">
+        <div class="tp-icon">📢</div>
+        <div>
+          <h3>Google AdMob (advertising)</h3>
+          <p>
+            Serves banner and interstitial ads in the free version. It may use
+            your device's advertising identifier and app-usage data to show and
+            measure ads. Depending on your region and choices, ads may be
+            personalised or non-personalised. <strong>Upgrading to Foldary Pro
+            removes all ads and stops the ad SDK from loading.</strong>
+          </p>
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">→ How Google uses advertising data</a>
+        </div>
+      </div>
+      <div class="tp-item">
+        <div class="tp-icon">💳</div>
+        <div>
+          <h3>Google Play Billing</h3>
+          <p>
+            Processes Foldary Pro purchases. Google handles all payment details;
+            Foldary receives only whether your purchase is active. We never see
+            or store your card or billing information.
+          </p>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">→ Google Privacy Policy</a>
+        </div>
+      </div>
+      <div class="tp-item">
+        <div class="tp-icon">🔥</div>
+        <div>
+          <h3>Google Play services &amp; ML Kit</h3>
+          <p>
+            Powers on-device document scanning, OCR, and barcode scanning, and
+            delivers the recognition models. Processing happens on your device;
+            Google may collect diagnostic information per its policies.
+          </p>
+          <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener">→ ML Kit Terms &amp; Privacy</a>
+        </div>
+      </div>
+      <div class="tp-item">
+        <div class="tp-icon">🔄</div>
+        <div>
+          <h3>Google Play In-App Updates</h3>
+          <p>
+            Checks whether a newer version of Foldary is available and helps you
+            update. Handled entirely by Google Play.
+          </p>
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">→ Google Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Ads & choices -->
+  <section>
+    <h2><span class="icon">🎯</span> Ads &amp; Your Choices</h2>
+    <p>You are in control of ad-related data:</p>
+    <ul>
+      <li><strong>Remove ads entirely</strong> — upgrade to Foldary Pro; the ad SDK is then not loaded at all.</li>
+      <li><strong>Reset or delete your Advertising ID</strong> — in Android <em>Settings → Privacy → Ads</em> (menu names vary by device).</li>
+      <li><strong>Limit ad personalisation</strong> — via the same Android ad settings. In the EEA, UK, and Switzerland, personalised advertising is subject to your consent.</li>
+    </ul>
+  </section>
+
+  <!-- 8. Permissions -->
+  <section>
+    <h2><span class="icon">🛡️</span> Android Permissions</h2>
+    <p>Foldary requests only the permissions it needs for the features you use:</p>
+    <div class="permission-list">
+      <div class="permission-item">
+        <span class="perm-name">CAMERA</span>
+        <span class="perm-desc">To scan documents and capture images for the barcode, business-card, and receipt features. Captured images are processed on your device.</span>
+      </div>
+      <div class="permission-item">
+        <span class="perm-name">USE_BIOMETRIC</span>
+        <span class="perm-desc">To unlock the app with your fingerprint or face if you enable App Lock. Biometric matching is handled by Android; Foldary never accesses or stores your biometric data.</span>
+      </div>
+      <div class="permission-item">
+        <span class="perm-name">INTERNET</span>
+        <span class="perm-desc">Used only to load ads, process purchases, check for app updates, and download ML Kit models. Your documents are never transmitted.</span>
+      </div>
+    </div>
+    <p style="margin-top:16px;">
+      Foldary also registers as a share target so you can send images or PDFs to
+      it from other apps ("Open with Foldary"). Files shared to Foldary are
+      copied into the app and processed on your device.
+    </p>
+  </section>
+
+  <!-- 9. Storage & retention -->
+  <section>
+    <h2><span class="icon">💾</span> Data Storage &amp; Retention</h2>
+    <p>
+      All documents, details, OCR text, settings, and the app-lock hash are
+      stored in app-private storage on your device. They remain until you delete
+      them in the app or uninstall Foldary — Android removes all app data on
+      uninstall.
+    </p>
+    <p>
+      You can export or back up your documents (a single PDF, or a ZIP of your
+      library) through Android's file picker. Once exported, the copy is handled
+      by the destination you choose.
+    </p>
+    <div class="highlight orange">
+      <span class="hl-icon">⚠️</span>
+      <span class="hl-text">If you use Android's built-in backup (e.g.
+      Google&nbsp;One backup), app data may be backed up to your Google account
+      according to Google's own backup and privacy policies.</span>
+    </div>
+  </section>
+
+  <!-- 10. Exports & sharing -->
+  <section>
+    <h2><span class="icon">📤</span> Exports &amp; Sharing</h2>
+    <p>
+      Foldary lets you export or share PDFs, page images, extracted text
+      (<code>.txt</code>), contacts (<code>.vcf</code>), and receipt data
+      (<code>.csv</code>). When you share a file, it leaves Foldary's control and
+      is handled according to the privacy policy of the app or service you send
+      it to.
+    </p>
+    <p>
+      Business-card and receipt data are generated locally from OCR and are only
+      shared when you choose to share them.
+    </p>
+  </section>
+
+  <!-- 11. Children's privacy -->
+  <section>
+    <h2><span class="icon">👶</span> Children's Privacy</h2>
+    <p>
+      Foldary is a productivity tool intended for a general, adult audience. It
+      is not directed to children under the age of 13 (or the applicable age of
+      digital consent in your jurisdiction), and because the free version shows
+      ads we recommend it be used by adults. We do not knowingly collect personal
+      information from children. If you believe a child has provided data through
+      the app, please contact us and we will take appropriate action.
+    </p>
+  </section>
+
+  <!-- 12. Security -->
+  <section>
+    <h2><span class="icon">🔐</span> Security</h2>
+    <p>
+      Your documents are kept in app-private storage, and the optional App Lock
+      (PIN + biometric) adds a local barrier — PINs are stored only as a salted
+      hash, never in plain text.
+    </p>
+    <p>
+      Because your documents are stored locally, their security depends primarily
+      on the security of your device. We recommend using a screen lock and
+      keeping your Android OS up to date. Foldary does not transmit your documents
+      over the network, so there is no risk of them being intercepted in transit.
+    </p>
+  </section>
+
+  <!-- 13. Changes -->
+  <section>
+    <h2><span class="icon">🔁</span> Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, the "Last
+      updated" date at the top of this page will be revised. For significant
+      changes, we will make reasonable efforts to notify you (for example, via an
+      in-app notice or the Play Store update description).
+    </p>
+    <p>Continued use of Foldary after an update constitutes acceptance of the revised policy.</p>
+  </section>
+
+  <!-- 14. Contact -->
+  <section>
+    <h2><span class="icon">✉️</span> Contact Us</h2>
+    <p>If you have any questions or feedback about this Privacy Policy or Foldary's privacy practices, please contact us:</p>
+    <div class="contact-box">
+      <p><strong>TechItEasy</strong></p>
+      <p>Email: <a href="mailto:techiteasydesk@gmail.com">techiteasydesk@gmail.com</a></p>
+    </div>
+  </section>
+
+</div><!-- /container -->
+
+<footer>
+  <p>© 2026 TechItEasy. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
