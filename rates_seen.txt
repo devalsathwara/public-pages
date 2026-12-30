@@ -1,0 +1,55 @@
+./documents/fpppa_documents/q121-22/Circular_FS_Q1_FY 2021-22.pdf
+./documents/fpppa_documents/q121-22/FS I Qtr 2021-22.pdf
+./documents/fpppa_documents/q220-21/Circular_FS Qtr II_FY 2020-21.pdf
+./documents/fpppa_documents/q220-21/FS II Qtr 2020-21_GERC.pdf
+./documents/fpppa_documents/q221-22/Circular_FS_Q2_FY 2021-22.pdf
+./documents/fpppa_documents/q221-22/FS II Qtr 2021-22.pdf
+./documents/fpppa_documents/q222-22/Approval for Additional FPPPA recovery of Rs. 0.10 per unit towards Q2.pdf
+./documents/fpppa_documents/q222-22/Circular_FS_Q3_FY 2021-22.pdf
+./documents/fpppa_documents/q222-22/FS III Qtr 2021-22_GERC.pdf
+./documents/fpppa_documents/q320-21/Circular for FPPPA Q3 2020-21.pdf 
+./documents/fpppa_documents/q420-21/Circular_FS_IV Qtr_FY 2020-21.pdf
+./documents/fpppa_documents/q420-21/FS_Qtr 3 & 4_GERC.pdf
+./documents/fpppa_documents/q421-22/Approval for additional FPPPA recovery of Rs. 0.20 per unit towards Q2 of FY 2021-22.pdf
+./documents/fpppa_documents/q421-22/Circular_FA_Q4_FY 2021-22.pdf
+./documents/fpppa_documents/q421-22/FS IV Qtr 2021-22.pdf
+./documents/fpppa_documents/qua1_26_27/Circular_FS_Q1_FY_2026-27_DISCOM.PDF
+./documents/fpppa_documents/qua1_26_27/FS_Qtr_I_2026-27.pdf
+./documents/fpppa_documents/qua2_26_27/FS_Qtr_II_2026-27.pdf
+./documents/fpppa_documents/quater1_22_23/Circular_FS_Q1_FY 2022-23.pdf
+./documents/fpppa_documents/quater1_22_23/FS Qtr 1 FY 2022-23.pdf
+./documents/fpppa_documents/quater1_23_24/Approval_for_recovery_of_FPPPA_charges.pdf
+./documents/fpppa_documents/quater1_23_24/Circular_FS_Q1_FY_23-24.pdf
+./documents/fpppa_documents/quater1_23_24/FS_I_QTR_2023-24.pdf
+./documents/fpppa_documents/quater1_24_25/Circular_FS_Q1_FY 24-25.pdf
+./documents/fpppa_documents/quater1_24_25/FS_I_Qtr_2024-25.pdf
+./documents/fpppa_documents/quater1_25_26_new/Circular_FS_Q1_FY 2025-26_DISCOM_Rev.pdf
+./documents/fpppa_documents/quater1_25_26_new/FS_I_Qtr 2025-26.pdf
+./documents/fpppa_documents/quater2_22_23/Circular_FS_Q2_FY 2022-23.pdf
+./documents/fpppa_documents/quater2_22_23/FS II Qtr 2022-23.pdf
+./documents/fpppa_documents/quater2_23_24/Circular_FS_Q2_FY_23-24.pdf
+./documents/fpppa_documents/quater2_23_24/FS_II_Qtr_2023-24.pdf
+./documents/fpppa_documents/quater2_24_25/Circular_FS_Q2_FY_2024-25.pdf
+./documents/fpppa_documents/quater2_24_25/FS_II_Qtr_2024-25.pdf
+./documents/fpppa_documents/quater2_25_26/Circular_FS_Q2_FY_2025-26_DISCOM.PDF
+./documents/fpppa_documents/quater2_25_26/FS_Qtr_II_2025-26_merge.pdf
+./documents/fpppa_documents/quater3_22_23/Approval for recovery of FPPPA charges.pdf
+./documents/fpppa_documents/quater3_22_23/Circular_FS_Q3_FY 2022-23.pdf
+./documents/fpppa_documents/quater3_22_23/FS III Qtr 2022-23.pdf
+./documents/fpppa_documents/quater3_23_24/Circular_FS_Q3_FY_23-24.pdf
+./documents/fpppa_documents/quater3_23_24/FS_III_Qtr_2023-24.pdf
+./documents/fpppa_documents/quater3_24_25/Circular_FS_Q3_FY 2024-25.pdf
+./documents/fpppa_documents/quater3_25_26/Circular_FS_Q3_FY 2025-26_DISCOM.PDF
+./documents/fpppa_documents/quater3_25_26/FS_III_Qtr 2025-26.pdf
+./documents/fpppa_documents/quater4_22_23/Approval for recovery of FPPPA charges.pdf
+./documents/fpppa_documents/quater4_22_23/Circular_FS_Q4_FY 2022-23.pdf
+./documents/fpppa_documents/quater4_22_23/FS IV Qtr 2022-23_Final.pdf
+./documents/fpppa_documents/quater4_23_24/Circular_FS_Q4_FY 23-24.pdf
+./documents/fpppa_documents/quater4_23_24/FS_IV_Qtr_2023-24.pdf
+./documents/fpppa_documents/quater4_24_25/Circular_FS_Q4_FY_2024-25_DISCOM.pdf
+./documents/fpppa_documents/quater4_24_25/FS-IV_Qtr_2024-25.pdf
+./documents/fpppa_documents/quater4_24_25/FS_III_Qtr_2024-25.pdf
+./documents/fpppa_documents/quater4_25_26/Circular_FS_Q4_FY 2025-26_DISCOM.PDF
+./documents/fpppa_documents/quater4_25_26/FS_Qtr_IV_2025-26.pdf
+./documents/fpppa_documents/quater_2_24_25_pt_2/Circular_FS_Q2_FY 2024-25_DISCOM.PDF
+./documents/fpppa_documents/quater_2_24_25_pt_2/FS_II_Qtr_2024-25.pdf
