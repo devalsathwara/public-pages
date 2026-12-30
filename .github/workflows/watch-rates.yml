@@ -1,0 +1,104 @@
+# Looks once a day whether the page of Gujarat's state companies lists a new fuel
+# charge paper, and opens an issue when it does. For the other companies it only
+# reminds. GitHub sends the issue as an email.
+name: Watch electricity rates
+
+on:
+  schedule:
+    - cron: '23 4 * * *'           # every day, 9:53 in India
+    - cron: '23 5 1 2,5,8,11 *'    # the reminder for Torrent, four times a year
+    - cron: '23 6 2 * *'           # the reminder for the south, on the 2nd of each month
+  workflow_dispatch:                # the "Run workflow" button
+
+permissions:
+  contents: write
+  issues: write
+
+env:
+  PAGE: https://www.guvnl.com/guvnl_fpppa.html
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  state-companies:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 4 * * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Look for new papers
+        id: look
+        run: |
+          set -o pipefail
+          export LC_ALL=C
+          mkdir -p "$RUNNER_TEMP/look"
+          cd "$RUNNER_TEMP/look"
+          curl --fail --silent --show-error --location --retry 3 --max-time 60 "$PAGE" -o page.html
+          grep -oiE 'href="[^"]*fpppa_documents/[^"]*"' page.html | cut -d '"' -f 2 | sort -u > now.txt ||
+            { echo "::error::The page looks different: no fuel charge papers found."; exit 1; }
+          touch "$GITHUB_WORKSPACE/rates_seen.txt"
+          sort -u "$GITHUB_WORKSPACE/rates_seen.txt" > seen.txt
+          comm -13 seen.txt now.txt > new.txt
+          sort -u seen.txt now.txt > all.txt
+          if [ ! -s seen.txt ]; then
+            echo "title=The watch on electricity rates has started" >> "$GITHUB_OUTPUT"
+          elif [ -s new.txt ]; then
+            echo "title=New fuel charge paper on the page of the state companies" >> "$GITHUB_OUTPUT"
+          fi
+          {
+            echo "Page: $PAGE"
+            echo
+            echo "A file named Circular holds the new rate. A file named FS holds the calculation behind it."
+            echo
+            sed 's/^/- /' new.txt
+          } > body.md
+
+      - name: Open an issue
+        if: steps.look.outputs.title != ''
+        env:
+          TITLE: ${{ steps.look.outputs.title }}
+        run: |
+          body="$RUNNER_TEMP/look/body.md"
+          gh issue create --title "$TITLE" --body-file "$body" --assignee "$GITHUB_REPOSITORY_OWNER" ||
+            gh issue create --title "$TITLE" --body-file "$body"
+
+      - name: Remember what was seen
+        if: steps.look.outputs.title != ''
+        run: |
+          cp "$RUNNER_TEMP/look/all.txt" rates_seen.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add rates_seen.txt
+          git commit -m 'Remember the fuel charge papers seen'
+          git push
+
+  torrent:
+    if: github.event.schedule == '23 5 1 2,5,8,11 *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          title='Look at the fuel charge percentage of Torrent Power'
+          body='Ahmedabad and Surat have different percentages. Torrent publishes them about every three months, and its website refuses programs. Look at a new bill or at torrentpower.com yourself.'
+          gh issue create --title "$title" --body "$body" --assignee "$GITHUB_REPOSITORY_OWNER" ||
+            gh issue create --title "$title" --body "$body"
+
+  south:
+    if: github.event.schedule == '23 6 2 * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          title='Look at the monthly fuel charges of Kerala, Karnataka and Andhra Pradesh'
+          cat > "$RUNNER_TEMP/body.md" <<'END'
+          They change every month. How to put them in: online/README.md, "When a rate changes".
+
+          - KSEB, for bills of one month and of two: https://kseb.in (Regulatory Affairs, Fuel Surcharge)
+          - BESCOM: https://bescom.karnataka.gov.in/223/fuel-and-power-purchase-cost-adjustment-charges/en
+          - MESCOM: https://mescom.karnataka.gov.in/167/fuel-and-power-purchase-cost-adjustment-/en
+          - CESC: https://cescmysore.karnataka.gov.in/227/fuel-and-power-purchase-cost-adjustment-2026-27/en
+          - HESCOM: https://hescom.karnataka.gov.in/95/fuel-and-power-purchase-cost-adjustment-charges-%28fppca%29/en
+          - GESCOM: https://gescom.karnataka.gov.in/135/fac/en
+          - APSPDCL, APCPDCL and APEPDCL: https://aperc.gov.in and the websites of the companies
+          END
+          gh issue create --title "$title" --body-file "$RUNNER_TEMP/body.md" --assignee "$GITHUB_REPOSITORY_OWNER" ||
+            gh issue create --title "$title" --body-file "$RUNNER_TEMP/body.md"
