@@ -1,0 +1,3710 @@
+{
+ "schema": 1,
+ "revision": 2,
+ "id": "gujarat_fy2026_27",
+ "packs": [
+  {
+   "id": "ugvcl",
+   "names": {
+    "en": "UGVCL",
+    "gu": "UGVCL",
+    "hi": "UGVCL"
+   },
+   "regions": {
+    "en": "North Gujarat",
+    "gu": "ઉત્તર ગુજરાત",
+    "hi": "उत्तर गुजरात"
+   },
+   "states": {
+    "en": "Gujarat",
+    "gu": "ગુજરાત",
+    "hi": "गुजरात"
+   },
+   "sources": {
+    "en": "Gujarat Electricity Regulatory Commission, tariff schedules",
+    "gu": "ગુજરાત ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવ લિસ્ટ",
+    "hi": "गुजरात इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट लिस्ट"
+   },
+   "aliases": [
+    "Ahmedabad",
+    "Gandhinagar",
+    "Mehsana",
+    "Patan",
+    "Banaskantha",
+    "Palanpur",
+    "Sabarkantha",
+    "Himatnagar",
+    "Aravalli",
+    "Arvalli",
+    "Modasa",
+    "અમદાવાદ",
+    "ગાંધીનગર",
+    "મહેસાણા",
+    "પાટણ",
+    "બનાસકાંઠા",
+    "પાલનપુર",
+    "સાબરકાંઠા",
+    "હિંમતનગર",
+    "અરવલ્લી",
+    "મોડાસા",
+    "अहमदाबाद",
+    "गांधीनगर"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "GERC tariff schedule, 1 April 2026",
+   "sourceUrl": "https://gercin.org",
+   "verified": true,
+   "checkedOn": "2026-12-22",
+   "reviewBy": "2027-03-22",
+   "defaultBillingMonths": 2,
+   "monthRule": "stretched",
+   "plans": [
+    {
+     "area": "city",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 3.05
+      },
+      {
+       "units": 50,
+       "rate": 3.5
+      },
+      {
+       "units": 150,
+       "rate": 4.15
+      },
+      {
+       "rate": 5.2
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 15
+    },
+    {
+     "area": "city",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.96
+      },
+      {
+       "units": 50,
+       "rate": 3.4
+      },
+      {
+       "units": 150,
+       "rate": 4.03
+      },
+      {
+       "rate": 5.04
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 15
+    },
+    {
+     "area": "village",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.65
+      },
+      {
+       "units": 50,
+       "rate": 3.1
+      },
+      {
+       "units": 150,
+       "rate": 3.75
+      },
+      {
+       "rate": 4.9
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 7.5
+    },
+    {
+     "area": "village",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.57
+      },
+      {
+       "units": 50,
+       "rate": 3.01
+      },
+      {
+       "units": 150,
+       "rate": 3.64
+      },
+      {
+       "rate": 4.75
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 7.5
+    }
+   ],
+   "bpl": {
+    "units": 50,
+    "fixedPerMonth": 5
+   },
+   "fixed": {
+    "by": "load",
+    "usual": "upTo2",
+    "options": [
+     {
+      "id": "upTo2",
+      "upToKw": 2,
+      "perMonth": 15
+     },
+     {
+      "id": "upTo4",
+      "aboveKw": 2,
+      "upToKw": 4,
+      "perMonth": 25
+     },
+     {
+      "id": "upTo6",
+      "aboveKw": 4,
+      "upToKw": 6,
+      "perMonth": 45
+     },
+     {
+      "id": "above6",
+      "aboveKw": 6,
+      "perMonth": 70
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-07-01",
+     "perUnit": 2.45,
+     "percent": 3.99,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 2.3,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.25,
+    "years": 5
+   },
+   "sums": {
+    "fuelPercent": {
+     "verified": true,
+     "sourceTitle": "GERC tariff order, para 8.2",
+     "sourceText": "Energy Charge + Base FPPAS and Fixed/Demand Charge (Not on Excess Demand Charges, ToU Charges or other rebate/penalties)",
+     "note": "On the fixed charge: not seen on a bill"
+    },
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Gujarat Electricity Duty Act 1958, Schedule I",
+     "sourceText": "\"consumption charges\" means the charges payable by the consumer to the licensee"
+    }
+   },
+   "daytime": [
+    {
+     "from": "2026-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 17,
+     "meters": [
+      "smart",
+      "prepaid"
+     ],
+     "sourceTitle": "GERC \"Tariff Schedule of DGVCL, MGVCL, PGVCL & UGVCL w.e.f. 01.04.2026\", clauses 1.4 (Rate RGP) and 2.4 (Rate RGP Rural)",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "from": "2025-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [
+      "prepaid"
+     ],
+     "sourceTitle": "GERC tariff schedule w.e.f. 01.04.2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "rate": 0,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [],
+     "sourceTitle": "No daytime discount before 1 April 2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": "pgvcl",
+   "names": {
+    "en": "PGVCL",
+    "gu": "PGVCL",
+    "hi": "PGVCL"
+   },
+   "regions": {
+    "en": "Saurashtra and Kutch",
+    "gu": "સૌરાષ્ટ્ર અને કચ્છ",
+    "hi": "सौराष्ट्र और कच्छ"
+   },
+   "states": {
+    "en": "Gujarat",
+    "gu": "ગુજરાત",
+    "hi": "गुजरात"
+   },
+   "sources": {
+    "en": "Gujarat Electricity Regulatory Commission, tariff schedules",
+    "gu": "ગુજરાત ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવ લિસ્ટ",
+    "hi": "गुजरात इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट लिस्ट"
+   },
+   "aliases": [
+    "Rajkot",
+    "Jamnagar",
+    "Junagadh",
+    "Porbandar",
+    "Bhavnagar",
+    "Surendranagar",
+    "Amreli",
+    "Botad",
+    "Morbi",
+    "Dwarka",
+    "Gir Somnath",
+    "Bhuj",
+    "Anjar",
+    "રાજકોટ",
+    "જામનગર",
+    "જૂનાગઢ",
+    "પોરબંદર",
+    "ભાવનગર",
+    "સુરેન્દ્રનગર",
+    "અમરેલી",
+    "બોટાદ",
+    "મોરબી",
+    "દ્વારકા",
+    "ગીર સોમનાથ",
+    "ભુજ",
+    "અંજાર"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "GERC tariff schedule, 1 April 2026",
+   "sourceUrl": "https://gercin.org",
+   "verified": true,
+   "checkedOn": "2026-12-22",
+   "reviewBy": "2027-03-22",
+   "defaultBillingMonths": 2,
+   "monthRule": "stretched",
+   "plans": [
+    {
+     "area": "city",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 3.05
+      },
+      {
+       "units": 50,
+       "rate": 3.5
+      },
+      {
+       "units": 150,
+       "rate": 4.15
+      },
+      {
+       "rate": 5.2
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 15
+    },
+    {
+     "area": "city",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.96
+      },
+      {
+       "units": 50,
+       "rate": 3.4
+      },
+      {
+       "units": 150,
+       "rate": 4.03
+      },
+      {
+       "rate": 5.04
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 15
+    },
+    {
+     "area": "village",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.65
+      },
+      {
+       "units": 50,
+       "rate": 3.1
+      },
+      {
+       "units": 150,
+       "rate": 3.75
+      },
+      {
+       "rate": 4.9
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 7.5
+    },
+    {
+     "area": "village",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.57
+      },
+      {
+       "units": 50,
+       "rate": 3.01
+      },
+      {
+       "units": 150,
+       "rate": 3.64
+      },
+      {
+       "rate": 4.75
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 7.5
+    }
+   ],
+   "bpl": {
+    "units": 50,
+    "fixedPerMonth": 5
+   },
+   "fixed": {
+    "by": "load",
+    "usual": "upTo2",
+    "options": [
+     {
+      "id": "upTo2",
+      "upToKw": 2,
+      "perMonth": 15
+     },
+     {
+      "id": "upTo4",
+      "aboveKw": 2,
+      "upToKw": 4,
+      "perMonth": 25
+     },
+     {
+      "id": "upTo6",
+      "aboveKw": 4,
+      "upToKw": 6,
+      "perMonth": 45
+     },
+     {
+      "id": "above6",
+      "aboveKw": 6,
+      "perMonth": 70
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-07-01",
+     "perUnit": 2.45,
+     "percent": 3.99,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 2.3,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.25,
+    "years": 5
+   },
+   "sums": {
+    "fuelPercent": {
+     "verified": true,
+     "sourceTitle": "GERC tariff order, para 8.2",
+     "sourceText": "Energy Charge + Base FPPAS and Fixed/Demand Charge (Not on Excess Demand Charges, ToU Charges or other rebate/penalties)",
+     "note": "On the fixed charge: not seen on a bill"
+    },
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Gujarat Electricity Duty Act 1958, Schedule I",
+     "sourceText": "\"consumption charges\" means the charges payable by the consumer to the licensee"
+    }
+   },
+   "daytime": [
+    {
+     "from": "2026-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 17,
+     "meters": [
+      "smart",
+      "prepaid"
+     ],
+     "sourceTitle": "GERC \"Tariff Schedule of DGVCL, MGVCL, PGVCL & UGVCL w.e.f. 01.04.2026\", clauses 1.4 (Rate RGP) and 2.4 (Rate RGP Rural)",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "from": "2025-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [
+      "prepaid"
+     ],
+     "sourceTitle": "GERC tariff schedule w.e.f. 01.04.2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "rate": 0,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [],
+     "sourceTitle": "No daytime discount before 1 April 2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": "mgvcl",
+   "names": {
+    "en": "MGVCL",
+    "gu": "MGVCL",
+    "hi": "MGVCL"
+   },
+   "regions": {
+    "en": "Central Gujarat",
+    "gu": "મધ્ય ગુજરાત",
+    "hi": "मध्य गुजरात"
+   },
+   "states": {
+    "en": "Gujarat",
+    "gu": "ગુજરાત",
+    "hi": "गुजरात"
+   },
+   "sources": {
+    "en": "Gujarat Electricity Regulatory Commission, tariff schedules",
+    "gu": "ગુજરાત ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવ લિસ્ટ",
+    "hi": "गुजरात इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट लिस्ट"
+   },
+   "aliases": [
+    "Vadodara",
+    "Baroda",
+    "Anand",
+    "Kheda",
+    "Nadiad",
+    "Panchmahal",
+    "Godhra",
+    "Dahod",
+    "Mahisagar",
+    "Chhota Udepur",
+    "વડોદરા",
+    "આણંદ",
+    "ખેડા",
+    "નડિયાદ",
+    "પંચમહાલ",
+    "ગોધરા",
+    "દાહોદ",
+    "મહીસાગર",
+    "છોટા ઉદેપુર"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "GERC tariff schedule, 1 April 2026",
+   "sourceUrl": "https://gercin.org",
+   "verified": true,
+   "checkedOn": "2026-12-22",
+   "reviewBy": "2027-03-22",
+   "defaultBillingMonths": 2,
+   "monthRule": "stretched",
+   "plans": [
+    {
+     "area": "city",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 3.05
+      },
+      {
+       "units": 50,
+       "rate": 3.5
+      },
+      {
+       "units": 150,
+       "rate": 4.15
+      },
+      {
+       "rate": 5.2
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 15
+    },
+    {
+     "area": "city",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.96
+      },
+      {
+       "units": 50,
+       "rate": 3.4
+      },
+      {
+       "units": 150,
+       "rate": 4.03
+      },
+      {
+       "rate": 5.04
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 15
+    },
+    {
+     "area": "village",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.65
+      },
+      {
+       "units": 50,
+       "rate": 3.1
+      },
+      {
+       "units": 150,
+       "rate": 3.75
+      },
+      {
+       "rate": 4.9
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 7.5
+    },
+    {
+     "area": "village",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.57
+      },
+      {
+       "units": 50,
+       "rate": 3.01
+      },
+      {
+       "units": 150,
+       "rate": 3.64
+      },
+      {
+       "rate": 4.75
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 7.5
+    }
+   ],
+   "bpl": {
+    "units": 50,
+    "fixedPerMonth": 5
+   },
+   "fixed": {
+    "by": "load",
+    "usual": "upTo2",
+    "options": [
+     {
+      "id": "upTo2",
+      "upToKw": 2,
+      "perMonth": 15
+     },
+     {
+      "id": "upTo4",
+      "aboveKw": 2,
+      "upToKw": 4,
+      "perMonth": 25
+     },
+     {
+      "id": "upTo6",
+      "aboveKw": 4,
+      "upToKw": 6,
+      "perMonth": 45
+     },
+     {
+      "id": "above6",
+      "aboveKw": 6,
+      "perMonth": 70
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-07-01",
+     "perUnit": 2.45,
+     "percent": 3.99,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 2.3,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.25,
+    "years": 5
+   },
+   "sums": {
+    "fuelPercent": {
+     "verified": true,
+     "sourceTitle": "GERC tariff order, para 8.2",
+     "sourceText": "Energy Charge + Base FPPAS and Fixed/Demand Charge (Not on Excess Demand Charges, ToU Charges or other rebate/penalties)",
+     "note": "On the fixed charge: not seen on a bill"
+    },
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Gujarat Electricity Duty Act 1958, Schedule I",
+     "sourceText": "\"consumption charges\" means the charges payable by the consumer to the licensee"
+    }
+   },
+   "daytime": [
+    {
+     "from": "2026-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 17,
+     "meters": [
+      "smart",
+      "prepaid"
+     ],
+     "sourceTitle": "GERC \"Tariff Schedule of DGVCL, MGVCL, PGVCL & UGVCL w.e.f. 01.04.2026\", clauses 1.4 (Rate RGP) and 2.4 (Rate RGP Rural)",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "from": "2025-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [
+      "prepaid"
+     ],
+     "sourceTitle": "GERC tariff schedule w.e.f. 01.04.2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "rate": 0,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [],
+     "sourceTitle": "No daytime discount before 1 April 2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": "dgvcl",
+   "names": {
+    "en": "DGVCL",
+    "gu": "DGVCL",
+    "hi": "DGVCL"
+   },
+   "regions": {
+    "en": "South Gujarat",
+    "gu": "દક્ષિણ ગુજરાત",
+    "hi": "दक्षिण गुजरात"
+   },
+   "states": {
+    "en": "Gujarat",
+    "gu": "ગુજરાત",
+    "hi": "गुजरात"
+   },
+   "sources": {
+    "en": "Gujarat Electricity Regulatory Commission, tariff schedules",
+    "gu": "ગુજરાત ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવ લિસ્ટ",
+    "hi": "गुजरात इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट लिस्ट"
+   },
+   "aliases": [
+    "Surat",
+    "Bharuch",
+    "Ankleshwar",
+    "Narmada",
+    "Tapi",
+    "Navsari",
+    "Valsad",
+    "Vapi",
+    "Dang",
+    "સુરત",
+    "ભરૂચ",
+    "અંકલેશ્વર",
+    "નર્મદા",
+    "તાપી",
+    "નવસારી",
+    "વલસાડ",
+    "વાપી",
+    "ડાંગ",
+    "सूरत"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "GERC tariff schedule, 1 April 2026",
+   "sourceUrl": "https://gercin.org",
+   "verified": true,
+   "checkedOn": "2026-12-22",
+   "reviewBy": "2027-03-22",
+   "defaultBillingMonths": 2,
+   "monthRule": "stretched",
+   "plans": [
+    {
+     "area": "city",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 3.05
+      },
+      {
+       "units": 50,
+       "rate": 3.5
+      },
+      {
+       "units": 150,
+       "rate": 4.15
+      },
+      {
+       "rate": 5.2
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 15
+    },
+    {
+     "area": "city",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.96
+      },
+      {
+       "units": 50,
+       "rate": 3.4
+      },
+      {
+       "units": 150,
+       "rate": 4.03
+      },
+      {
+       "rate": 5.04
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 15
+    },
+    {
+     "area": "village",
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.65
+      },
+      {
+       "units": 50,
+       "rate": 3.1
+      },
+      {
+       "units": 150,
+       "rate": 3.75
+      },
+      {
+       "rate": 4.9
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 7.5
+    },
+    {
+     "area": "village",
+     "meter": "prepaid",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 2.57
+      },
+      {
+       "units": 50,
+       "rate": 3.01
+      },
+      {
+       "units": 150,
+       "rate": 3.64
+      },
+      {
+       "rate": 4.75
+      }
+     ],
+     "bplRate": 1.46,
+     "dutyPercent": 7.5
+    }
+   ],
+   "bpl": {
+    "units": 50,
+    "fixedPerMonth": 5
+   },
+   "fixed": {
+    "by": "load",
+    "usual": "upTo2",
+    "options": [
+     {
+      "id": "upTo2",
+      "upToKw": 2,
+      "perMonth": 15
+     },
+     {
+      "id": "upTo4",
+      "aboveKw": 2,
+      "upToKw": 4,
+      "perMonth": 25
+     },
+     {
+      "id": "upTo6",
+      "aboveKw": 4,
+      "upToKw": 6,
+      "perMonth": 45
+     },
+     {
+      "id": "above6",
+      "aboveKw": 6,
+      "perMonth": 70
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-07-01",
+     "perUnit": 2.45,
+     "percent": 3.99,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 2.3,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.25,
+    "years": 5
+   },
+   "sums": {
+    "fuelPercent": {
+     "verified": true,
+     "sourceTitle": "GERC tariff order, para 8.2",
+     "sourceText": "Energy Charge + Base FPPAS and Fixed/Demand Charge (Not on Excess Demand Charges, ToU Charges or other rebate/penalties)",
+     "note": "On the fixed charge: not seen on a bill"
+    },
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Gujarat Electricity Duty Act 1958, Schedule I",
+     "sourceText": "\"consumption charges\" means the charges payable by the consumer to the licensee"
+    }
+   },
+   "daytime": [
+    {
+     "from": "2026-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 17,
+     "meters": [
+      "smart",
+      "prepaid"
+     ],
+     "sourceTitle": "GERC \"Tariff Schedule of DGVCL, MGVCL, PGVCL & UGVCL w.e.f. 01.04.2026\", clauses 1.4 (Rate RGP) and 2.4 (Rate RGP Rural)",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "from": "2025-04-01",
+     "rate": 0.6,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [
+      "prepaid"
+     ],
+     "sourceTitle": "GERC tariff schedule w.e.f. 01.04.2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    },
+    {
+     "rate": 0,
+     "fromHour": 11,
+     "toHour": 15,
+     "meters": [],
+     "sourceTitle": "No daytime discount before 1 April 2025",
+     "sourceUrl": "https://gercin.org",
+     "verified": true
+    }
+   ]
+  },
+  {
+   "id": "torrent_ahmedabad",
+   "names": {
+    "en": "Torrent Power",
+    "gu": "ટોરેન્ટ પાવર",
+    "hi": "टोरेंट पावर"
+   },
+   "regions": {
+    "en": "Ahmedabad and Gandhinagar",
+    "gu": "અમદાવાદ અને ગાંધીનગર",
+    "hi": "अहमदाबाद और गांधीनगर"
+   },
+   "states": {
+    "en": "Gujarat",
+    "gu": "ગુજરાત",
+    "hi": "गुजरात"
+   },
+   "sources": {
+    "en": "Gujarat Electricity Regulatory Commission, tariff schedules",
+    "gu": "ગુજરાત ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવ લિસ્ટ",
+    "hi": "गुजरात इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट लिस्ट"
+   },
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "GERC order of 25 March 2026",
+   "sourceUrl": "https://gercin.org",
+   "verified": true,
+   "checkedOn": "2026-12-22",
+   "reviewBy": "2027-03-22",
+   "defaultBillingMonths": null,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 3.2
+      },
+      {
+       "units": 150,
+       "rate": 3.95
+      },
+      {
+       "rate": 5.0
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 15
+    }
+   ],
+   "bpl": {
+    "units": 50,
+    "fixedPerMonth": 5
+   },
+   "fixed": {
+    "by": "phase",
+    "usual": "single",
+    "options": [
+     {
+      "id": "single",
+      "perMonth": 25
+     },
+     {
+      "id": "three",
+      "perMonth": 65
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-10-01",
+     "perUnit": 3.72,
+     "percent": 8,
+     "verified": false,
+     "seenOnBill": true,
+     "percentNote": "8% for the billing months October to December 2026: thediscombill.com quotes Torrent's letter of 23 October 2026, and one bill of 21 Sep to 20 Nov 2026 has it. The letter itself was not read"
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 3.72,
+     "percent": 3.4,
+     "verified": false,
+     "seenOnBill": false,
+     "percentNote": "3.40% for the billing months April to September 2026: thediscombill.com quotes Torrent's letters of 30 April and 31 July 2026. The letters themselves were not read"
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.25,
+    "years": 5
+   },
+   "sums": {
+    "fuelPercent": {
+     "verified": true,
+     "sourceTitle": "Bill T1 in docs/BILL_IMPORT.md",
+     "sourceText": "FPPAS charges @ 8.00% of (A+B+C): energy, fixed and base fuel charge"
+    },
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Gujarat Electricity Duty Act 1958, Schedule I",
+     "sourceText": "\"consumption charges\" means the charges payable by the consumer to the licensee"
+    }
+   },
+   "daytime": [
+    {
+     "rate": 0,
+     "fromHour": 11,
+     "toHour": 17,
+     "meters": [],
+     "sourceTitle": "No daytime discount found for Torrent Power homes",
+     "sourceUrl": "https://gercin.org",
+     "verified": false
+    }
+   ]
+  },
+  {
+   "id": "torrent_surat",
+   "names": {
+    "en": "Torrent Power",
+    "gu": "ટોરેન્ટ પાવર",
+    "hi": "टोरेंट पावर"
+   },
+   "regions": {
+    "en": "Surat",
+    "gu": "સુરત",
+    "hi": "सूरत"
+   },
+   "states": {
+    "en": "Gujarat",
+    "gu": "ગુજરાત",
+    "hi": "गुजरात"
+   },
+   "sources": {
+    "en": "Gujarat Electricity Regulatory Commission, tariff schedules",
+    "gu": "ગુજરાત ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવ લિસ્ટ",
+    "hi": "गुजरात इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट लिस्ट"
+   },
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "GERC tariff schedule for Torrent Power, Surat, from 1 April 2026",
+   "sourceUrl": "https://gercin.org/viewdocument/dGFyaWZmc2NoZWR1bGVfcGRmXzE3ODYwOTcyNThfODA2Mw==",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-03-22",
+   "defaultBillingMonths": 1,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 50,
+       "rate": 3.2
+      },
+      {
+       "units": 50,
+       "rate": 3.65
+      },
+      {
+       "units": 150,
+       "rate": 4.25
+      },
+      {
+       "rate": 5.05
+      }
+     ],
+     "bplRate": 1.5,
+     "dutyPercent": 15
+    }
+   ],
+   "bpl": {
+    "units": 50,
+    "fixedPerMonth": 5
+   },
+   "fixed": {
+    "by": "phase",
+    "usual": "single",
+    "options": [
+     {
+      "id": "single",
+      "perMonth": 25
+     },
+     {
+      "id": "three",
+      "perMonth": 65
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-10-01",
+     "perUnit": 2.44,
+     "percent": 14,
+     "verified": false,
+     "seenOnBill": false,
+     "percentNote": "14.00% for October to December 2026: press reports of November 2026. The base charge is in GERC's order of 27 July 2026. The letters of Torrent Power about the percentage were not read"
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 2.44,
+     "percent": 8.56,
+     "verified": false,
+     "seenOnBill": false,
+     "percentNote": "8.56% for July to September 2026: thediscombill.com. The base charge is in GERC's order of 27 July 2026. The letters of Torrent Power about the percentage were not read"
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 2.44,
+     "percent": 2.41,
+     "verified": false,
+     "seenOnBill": false,
+     "percentNote": "2.41% for April to June 2026: thediscombill.com. The base charge is in GERC's order of 27 July 2026. The letters of Torrent Power about the percentage were not read"
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.25,
+    "years": 5
+   },
+   "sums": {
+    "fuelPercent": {
+     "verified": true,
+     "sourceTitle": "Printed bill of a home in Surat, July 2025, 223 units",
+     "sourceText": "11.60% of energy, fixed and base fuel charge"
+    },
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Gujarat Electricity Duty Act 1958, Schedule I",
+     "sourceText": "\"consumption charges\" means the charges payable by the consumer to the licensee"
+    }
+   }
+  },
+  {
+   "id": "tnpdcl",
+   "names": {
+    "en": "TNPDCL",
+    "gu": "TNPDCL",
+    "hi": "TNPDCL"
+   },
+   "regions": {
+    "en": "All of Tamil Nadu",
+    "gu": "આખું તમિલનાડુ",
+    "hi": "पूरा तमिलनाडु"
+   },
+   "states": {
+    "en": "Tamil Nadu",
+    "gu": "તમિલનાડુ",
+    "hi": "तमिलनाडु"
+   },
+   "sources": {
+    "en": "Tamil Nadu Electricity Regulatory Commission, tariff order",
+    "gu": "તમિલનાડુ ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "तमिलनाडु इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "TANGEDCO",
+    "TNEB",
+    "Chennai",
+    "Coimbatore",
+    "Madurai",
+    "Tiruchirappalli",
+    "Trichy",
+    "Salem",
+    "Tirunelveli",
+    "Erode",
+    "Vellore"
+   ],
+   "effectiveFrom": "2026-05-10",
+   "sourceTitle": "TNERC order no. 8 of 2026, 14 December 2026",
+   "sourceUrl": "https://tnerc.tn.gov.in/Orders/files/TO-Order%20No%20171220261515.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "defaultBillingMonths": 2,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "bands": [
+      {
+       "maxUnits": 250,
+       "slabs": [
+        {
+         "units": 100,
+         "rate": 0
+        },
+        {
+         "units": 100,
+         "rate": 4.7
+        },
+        {
+         "rate": 6.3
+        }
+       ]
+      },
+      {
+       "slabs": [
+        {
+         "units": 50,
+         "rate": 0
+        },
+        {
+         "units": 150,
+         "rate": 4.7
+        },
+        {
+         "units": 50,
+         "rate": 6.3
+        },
+        {
+         "units": 50,
+         "rate": 8.4
+        },
+        {
+         "units": 100,
+         "rate": 9.45
+        },
+        {
+         "units": 100,
+         "rate": 10.5
+        },
+        {
+         "rate": 11.55
+        }
+       ]
+      }
+     ],
+     "dutyPercent": 0
+    }
+   ],
+   "fixed": {
+    "by": "none"
+   },
+   "fuel": [
+    {
+     "from": "2026-05-10",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "notes": [
+    {
+     "text": {
+      "en": "If the meter is read late, the limits stay the same. A late reading can take you over 500 units.",
+      "gu": "મીટરનું રીડિંગ મોડું લેવાય તો પણ લિમિટ એટલી જ રહે છે. મોડું થાય તો 500 યુનિટ પાર થઈ શકે.",
+      "hi": "मीटर की रीडिंग देर से ली जाए तो भी लिमिट उतनी ही रहती है। देर होने पर 500 यूनिट पार हो सकती हैं।"
+     },
+     "solar": false
+    },
+    {
+     "text": {
+      "en": "Handloom weavers get more free units. This estimate does not count them.",
+      "gu": "હાથશાળ પર કામ કરતા વણકરોને વધારે યુનિટ મફત મળે છે. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "हथकरघा बुनकरों को ज़्यादा यूनिट मुफ़्त मिलती हैं। इस अंदाज़े में वे नहीं गिनी गई हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "The company also takes about ₹0.32 for each unit your solar system makes. This estimate leaves that out.",
+      "gu": "તમારું સોલાર જેટલા યુનિટ બનાવે, તેના પર કંપની યુનિટ દીઠ આશરે ₹0.32 ચાર્જ પણ લે છે. આ અંદાજમાં એ ચાર્જ ગણ્યો નથી.",
+      "hi": "आपका सोलर जितनी यूनिट बनाता है, उन पर कंपनी हर यूनिट के लगभग ₹0.32 भी लेती है। यह चार्ज इस अंदाज़े में नहीं गिना गया है।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0,
+    "carries": true
+   },
+   "sums": {
+    "duty": {
+     "verified": false,
+     "sourceTitle": "Official bill calculator of TNPDCL, 29 December 2026",
+     "sourceText": "No line for tax on the bill of a home"
+    }
+   }
+  },
+  {
+   "id": "kseb",
+   "names": {
+    "en": "KSEB",
+    "gu": "KSEB",
+    "hi": "KSEB"
+   },
+   "regions": {
+    "en": "All of Kerala",
+    "gu": "આખું કેરળ",
+    "hi": "पूरा केरल"
+   },
+   "states": {
+    "en": "Kerala",
+    "gu": "કેરળ",
+    "hi": "केरल"
+   },
+   "sources": {
+    "en": "Kerala Electricity Regulatory Commission, tariff order",
+    "gu": "કેરળ ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "केरल इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Thiruvananthapuram",
+    "Kochi",
+    "Ernakulam",
+    "Kozhikode",
+    "Thrissur",
+    "Kollam",
+    "Kannur",
+    "Kottayam",
+    "Palakkad",
+    "Malappuram"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "KSERC order OP 18/2023 of 5 December 2024, rates to 31 March 2027",
+   "sourceUrl": "https://kseb.in",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 2,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "bands": [
+      {
+       "maxUnits": 250,
+       "slabs": [
+        {
+         "units": 50,
+         "rate": 3.35
+        },
+        {
+         "units": 50,
+         "rate": 4.25
+        },
+        {
+         "units": 50,
+         "rate": 5.35
+        },
+        {
+         "units": 50,
+         "rate": 7.2
+        },
+        {
+         "rate": 8.5
+        }
+       ]
+      },
+      {
+       "maxUnits": 300,
+       "slabs": [
+        {
+         "rate": 6.75
+        }
+       ]
+      },
+      {
+       "maxUnits": 350,
+       "slabs": [
+        {
+         "rate": 7.6
+        }
+       ]
+      },
+      {
+       "maxUnits": 400,
+       "slabs": [
+        {
+         "rate": 7.95
+        }
+       ]
+      },
+      {
+       "maxUnits": 500,
+       "slabs": [
+        {
+         "rate": 8.25
+        }
+       ]
+      },
+      {
+       "slabs": [
+        {
+         "rate": 9.2
+        }
+       ]
+      }
+     ],
+     "dutyOnEnergy": true,
+     "dutyPercent": 10
+    }
+   ],
+   "fixed": {
+    "by": "phase",
+    "usual": "single",
+    "options": [
+     {
+      "id": "single",
+      "steps": [
+       {
+        "upTo": 50,
+        "amount": 50
+       },
+       {
+        "upTo": 100,
+        "amount": 85
+       },
+       {
+        "upTo": 150,
+        "amount": 105
+       },
+       {
+        "upTo": 200,
+        "amount": 140
+       },
+       {
+        "upTo": 250,
+        "amount": 160
+       },
+       {
+        "upTo": 300,
+        "amount": 220
+       },
+       {
+        "upTo": 350,
+        "amount": 240
+       },
+       {
+        "upTo": 400,
+        "amount": 260
+       },
+       {
+        "upTo": 500,
+        "amount": 285
+       },
+       {
+        "amount": 310
+       }
+      ],
+      "service": [
+       {
+        "amount": 6
+       }
+      ],
+      "support": {
+       "maxUnits": 120,
+       "slabs": [
+        {
+         "units": 20,
+         "rate": 0
+        },
+        {
+         "units": 6.0869565217,
+         "rate": 1.5
+        },
+        {
+         "units": 13.9130434783,
+         "rate": 0.35
+        },
+        {
+         "rate": 0.5
+        }
+       ],
+       "perMonth": 20
+      }
+     },
+     {
+      "id": "three",
+      "steps": [
+       {
+        "upTo": 50,
+        "amount": 130
+       },
+       {
+        "upTo": 100,
+        "amount": 175
+       },
+       {
+        "upTo": 150,
+        "amount": 205
+       },
+       {
+        "upTo": 200,
+        "amount": 215
+       },
+       {
+        "upTo": 250,
+        "amount": 235
+       },
+       {
+        "upTo": 300,
+        "amount": 240
+       },
+       {
+        "upTo": 350,
+        "amount": 250
+       },
+       {
+        "upTo": 400,
+        "amount": 260
+       },
+       {
+        "upTo": 500,
+        "amount": 285
+       },
+       {
+        "amount": 310
+       }
+      ],
+      "service": [
+       {
+        "amount": 15
+       }
+      ],
+      "support": {
+       "maxUnits": 120,
+       "slabs": [
+        {
+         "units": 60.8333333333,
+         "rate": 0
+        },
+        {
+         "units": 12.850877193,
+         "rate": 2.4
+        },
+        {
+         "rate": 0.5
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "service": {
+    "kind": "meterRent",
+    "steps": [
+     {
+      "amount": 6
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": 0.08,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0.11
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.04,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0.05
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": 0.03,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0.03
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.02,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0.03
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.01,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0.02,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0.02
+    },
+    {
+     "from": "2026-05-01",
+     "perUnit": 0.01,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0.01
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": -0.01,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false,
+     "perUnitMonthly": 0
+    }
+   ],
+   "fuelIsMonthly": true,
+   "notes": [
+    {
+     "text": {
+      "en": "Homes above 250 units a month can pay by the time of use. This estimate uses the normal price for every unit.",
+      "gu": "મહિને 250 થી વધારે યુનિટ વાપરતાં ઘરો માટે, કયા સમયે વીજળી વાપરી એ પ્રમાણે ભાવ જુદો હોઈ શકે. આ અંદાજમાં દરેક યુનિટનો સામાન્ય ભાવ ગણ્યો છે.",
+      "hi": "महीने में 250 से ज़्यादा यूनिट इस्तेमाल करने वाले घरों में दिन के अलग-अलग समय का रेट अलग हो सकता है। इस अंदाज़े में हर यूनिट का आम रेट गिना गया है।"
+     },
+     "solar": false
+    },
+    {
+     "text": {
+      "en": "Homes with a BPL card can pay less. This estimate does not count that.",
+      "gu": "BPL કાર્ડવાળાં ઘરોનું બિલ ઓછું આવી શકે. આ અંદાજમાં એ ગણ્યું નથી.",
+      "hi": "BPL कार्ड वाले घरों का बिल कम आ सकता है। यह छूट इस अंदाज़े में नहीं गिनी गई है।"
+     }
+    },
+    {
+     "text": {
+      "en": "A court case about the solar rules of Kerala is still open. Compare this estimate with your bill.",
+      "gu": "કેરળના સોલારના નિયમો વિશે કોર્ટમાં કેસ ચાલે છે. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "केरल के सोलर नियमों पर कोर्ट में मामला चल रहा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0,
+    "carries": true
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "KSEB, frequently asked questions",
+     "sourceText": "Electricity Duty= 10% of Energy Charge"
+    }
+   }
+  },
+  {
+   "id": "bescom",
+   "names": {
+    "en": "BESCOM",
+    "gu": "BESCOM",
+    "hi": "BESCOM"
+   },
+   "regions": {
+    "en": "Bengaluru, Tumakuru and Davanagere",
+    "gu": "બેંગલુરુ, તુમકુરુ અને દાવણગેરે",
+    "hi": "बेंगलुरु, तुमकुरु और दावणगेरे"
+   },
+   "states": {
+    "en": "Karnataka",
+    "gu": "કર્ણાટક",
+    "hi": "कर्नाटक"
+   },
+   "sources": {
+    "en": "Karnataka Electricity Regulatory Commission, tariff order",
+    "gu": "કર્ણાટક ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "कर्नाटक इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Bangalore",
+    "Ramanagara",
+    "Kolar",
+    "Chikkaballapur",
+    "Tumkur",
+    "Chitradurga"
+   ],
+   "effectiveFrom": "2026-05-01",
+   "sourceTitle": "KERC tariff order of 27 March 2025, rates of 2026-27, and the monthly FPPCA orders",
+   "sourceUrl": "https://bescom.karnataka.gov.in/uploads/media_to_upload1775021662.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendarForAll",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "rate": 5.8
+      }
+     ],
+     "surchargePerUnit": 0.35,
+     "dutyOnEnergy": true,
+     "dutyPercent": 9
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 150
+     }
+    ],
+    "usualKw": 2,
+    "round": "quarter"
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": -0.35,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.2,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": -0.34,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": -0.23,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.02,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.32,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0.38,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    },
+    {
+     "from": "2026-05-01",
+     "perUnit": 0.25,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": true
+    }
+   ],
+   "fuelIsMonthly": true,
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: free units a month",
+     "gu": "ગૃહ જ્યોતિ: મહિનાના મફત યુનિટ",
+     "hi": "गृह ज्योति: महीने की मुफ़्त यूनिट"
+    },
+    "hint": {
+     "en": "Copy \"Entitlement Units\" from your bill. Fill this in only if the bill also has \"Gruha Jyothi Subsidy\" lines. Otherwise leave it empty.",
+     "gu": "બિલમાં \"Entitlement Units\" ની સામેનો નંબર લખો. બિલમાં \"Gruha Jyothi Subsidy\" ની લાઇન પણ હોય તો જ લખો. નહીં તો ખાલી રાખો.",
+     "hi": "बिल से \"Entitlement Units\" देखकर लिखें। बिल में \"Gruha Jyothi Subsidy\" की लाइनें भी हों, तभी लिखें। नहीं तो खाली छोड़ दें।"
+    },
+    "maxUnits": 200,
+    "asksUnits": true
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Add up the \"FY 25 True up Charges\" lines of your last bill, with their tax. Take off the lines with a minus.",
+     "gu": "છેલ્લા બિલમાંથી \"FY 25 True up Charges\" ની બધી લાઇનોનો સરવાળો કરીને લખો, તેના ટેક્સ સાથે. માઇનસવાળી રકમ બાદ કરો.",
+     "hi": "पिछले बिल की \"FY 25 True up Charges\" वाली लाइनों की रकम जोड़कर लिखें, उनके टैक्स के साथ। माइनस वाली रकम घटा दें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "If the highest load on your meter goes over the load on your bill, about ₹225 is added for each extra kW. This estimate leaves that out.",
+      "gu": "મીટરમાં નોંધાયેલો સૌથી વધારે લોડ, બિલમાં લખેલા લોડથી ઉપર જાય તો વધારાના દરેક kW ના આશરે ₹225 લાગે છે. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "मीटर में आया सबसे ज़्यादा लोड अगर बिल पर लिखे लोड से ऊपर जाए, तो हर एक्स्ट्रा kW के लगभग ₹225 लगते हैं। यह चार्ज इस अंदाज़े में नहीं गिना गया है।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "25 printed bills of BESCOM, February to November 2026",
+     "sourceText": "Tax is 9% of the energy charge alone"
+    }
+   }
+  },
+  {
+   "id": "mescom",
+   "names": {
+    "en": "MESCOM",
+    "gu": "MESCOM",
+    "hi": "MESCOM"
+   },
+   "regions": {
+    "en": "Mangaluru, Udupi and Shivamogga",
+    "gu": "મેંગલુરુ, ઉડુપી અને શિવમોગ્ગા",
+    "hi": "मंगलुरु, उडुपी और शिवमोग्गा"
+   },
+   "states": {
+    "en": "Karnataka",
+    "gu": "કર્ણાટક",
+    "hi": "कर्नाटक"
+   },
+   "sources": {
+    "en": "Karnataka Electricity Regulatory Commission, tariff order",
+    "gu": "કર્ણાટક ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "कर्नाटक इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Mangalore",
+    "Dakshina Kannada",
+    "Shimoga",
+    "Chikkamagaluru"
+   ],
+   "effectiveFrom": "2026-05-01",
+   "sourceTitle": "KERC tariff order of 27 March 2025, rates of 2026-27, and the monthly FPPCA orders",
+   "sourceUrl": "https://mescom.karnataka.gov.in",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendarForAll",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "rate": 5.8
+      }
+     ],
+     "surchargePerUnit": 0.35,
+     "dutyOnEnergy": true,
+     "dutyPercent": 9
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 150
+     }
+    ],
+    "usualKw": 2,
+    "round": "quarter"
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": 0.03,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.24,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": 0.24,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.26,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.37,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.37,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0.38,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-05-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "fuelIsMonthly": true,
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: free units a month",
+     "gu": "ગૃહ જ્યોતિ: મહિનાના મફત યુનિટ",
+     "hi": "गृह ज्योति: महीने की मुफ़्त यूनिट"
+    },
+    "hint": {
+     "en": "Copy \"Entitlement Units\" from your bill. Fill this in only if the bill also has \"Gruha Jyothi Subsidy\" lines. Otherwise leave it empty.",
+     "gu": "બિલમાં \"Entitlement Units\" ની સામેનો નંબર લખો. બિલમાં \"Gruha Jyothi Subsidy\" ની લાઇન પણ હોય તો જ લખો. નહીં તો ખાલી રાખો.",
+     "hi": "बिल से \"Entitlement Units\" देखकर लिखें। बिल में \"Gruha Jyothi Subsidy\" की लाइनें भी हों, तभी लिखें। नहीं तो खाली छोड़ दें।"
+    },
+    "maxUnits": 200,
+    "asksUnits": true
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Add up the \"FY 25 True up Charges\" lines of your last bill, with their tax. Take off the lines with a minus.",
+     "gu": "છેલ્લા બિલમાંથી \"FY 25 True up Charges\" ની બધી લાઇનોનો સરવાળો કરીને લખો, તેના ટેક્સ સાથે. માઇનસવાળી રકમ બાદ કરો.",
+     "hi": "पिछले बिल की \"FY 25 True up Charges\" वाली लाइनों की रकम जोड़कर लिखें, उनके टैक्स के साथ। माइनस वाली रकम घटा दें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "If the highest load on your meter goes over the load on your bill, about ₹225 is added for each extra kW. This estimate leaves that out.",
+      "gu": "મીટરમાં નોંધાયેલો સૌથી વધારે લોડ, બિલમાં લખેલા લોડથી ઉપર જાય તો વધારાના દરેક kW ના આશરે ₹225 લાગે છે. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "मीटर में आया सबसे ज़्यादा लोड अगर बिल पर लिखे लोड से ऊपर जाए, तो हर एक्स्ट्रा kW के लगभग ₹225 लगते हैं। यह चार्ज इस अंदाज़े में नहीं गिना गया है।"
+     }
+    },
+    {
+     "text": {
+      "en": "These rates are from the official orders. We have not seen a bill of this company yet, so compare this estimate with yours.",
+      "gu": "આ ભાવ સરકારી ઓર્ડરમાંથી લીધા છે. આ કંપનીનું બિલ અમે હજી જોયું નથી, એટલે આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "ये रेट सरकारी ऑर्डर से लिए गए हैं। इस कंपनी का बिल हमने अभी तक नहीं देखा है, इसलिए इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "25 printed bills of BESCOM, February to November 2026",
+     "sourceText": "Tax is 9% of the energy charge alone"
+    }
+   }
+  },
+  {
+   "id": "cesc_mysuru",
+   "names": {
+    "en": "CESC",
+    "gu": "CESC",
+    "hi": "CESC"
+   },
+   "regions": {
+    "en": "Mysuru, Mandya and Hassan",
+    "gu": "મૈસુરુ, મંડ્યા અને હાસન",
+    "hi": "मैसूरु, मंड्या और हासन"
+   },
+   "states": {
+    "en": "Karnataka",
+    "gu": "કર્ણાટક",
+    "hi": "कर्नाटक"
+   },
+   "sources": {
+    "en": "Karnataka Electricity Regulatory Commission, tariff order",
+    "gu": "કર્ણાટક ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "कर्नाटक इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Mysore",
+    "Chamarajanagar",
+    "Kodagu",
+    "Coorg",
+    "CESCOM"
+   ],
+   "effectiveFrom": "2026-05-01",
+   "sourceTitle": "KERC tariff order of 27 March 2025, rates of 2026-27, and the monthly FPPCA orders",
+   "sourceUrl": "https://cescmysore.karnataka.gov.in",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendarForAll",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "rate": 5.8
+      }
+     ],
+     "surchargePerUnit": 0.35,
+     "dutyOnEnergy": true,
+     "dutyPercent": 9
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 150
+     }
+    ],
+    "usualKw": 2,
+    "round": "quarter"
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": -0.07,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.37,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": 0.25,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.25,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.41,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.41,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-05-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "fuelIsMonthly": true,
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: free units a month",
+     "gu": "ગૃહ જ્યોતિ: મહિનાના મફત યુનિટ",
+     "hi": "गृह ज्योति: महीने की मुफ़्त यूनिट"
+    },
+    "hint": {
+     "en": "Copy \"Entitlement Units\" from your bill. Fill this in only if the bill also has \"Gruha Jyothi Subsidy\" lines. Otherwise leave it empty.",
+     "gu": "બિલમાં \"Entitlement Units\" ની સામેનો નંબર લખો. બિલમાં \"Gruha Jyothi Subsidy\" ની લાઇન પણ હોય તો જ લખો. નહીં તો ખાલી રાખો.",
+     "hi": "बिल से \"Entitlement Units\" देखकर लिखें। बिल में \"Gruha Jyothi Subsidy\" की लाइनें भी हों, तभी लिखें। नहीं तो खाली छोड़ दें।"
+    },
+    "maxUnits": 200,
+    "asksUnits": true
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Add up the \"FY 25 True up Charges\" lines of your last bill, with their tax. Take off the lines with a minus.",
+     "gu": "છેલ્લા બિલમાંથી \"FY 25 True up Charges\" ની બધી લાઇનોનો સરવાળો કરીને લખો, તેના ટેક્સ સાથે. માઇનસવાળી રકમ બાદ કરો.",
+     "hi": "पिछले बिल की \"FY 25 True up Charges\" वाली लाइनों की रकम जोड़कर लिखें, उनके टैक्स के साथ। माइनस वाली रकम घटा दें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "If the highest load on your meter goes over the load on your bill, about ₹225 is added for each extra kW. This estimate leaves that out.",
+      "gu": "મીટરમાં નોંધાયેલો સૌથી વધારે લોડ, બિલમાં લખેલા લોડથી ઉપર જાય તો વધારાના દરેક kW ના આશરે ₹225 લાગે છે. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "मीटर में आया सबसे ज़्यादा लोड अगर बिल पर लिखे लोड से ऊपर जाए, तो हर एक्स्ट्रा kW के लगभग ₹225 लगते हैं। यह चार्ज इस अंदाज़े में नहीं गिना गया है।"
+     }
+    },
+    {
+     "text": {
+      "en": "These rates are from the official orders. We have not seen a bill of this company yet, so compare this estimate with yours.",
+      "gu": "આ ભાવ સરકારી ઓર્ડરમાંથી લીધા છે. આ કંપનીનું બિલ અમે હજી જોયું નથી, એટલે આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "ये रेट सरकारी ऑर्डर से लिए गए हैं। इस कंपनी का बिल हमने अभी तक नहीं देखा है, इसलिए इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "25 printed bills of BESCOM, February to November 2026",
+     "sourceText": "Tax is 9% of the energy charge alone"
+    }
+   }
+  },
+  {
+   "id": "hescom",
+   "names": {
+    "en": "HESCOM",
+    "gu": "HESCOM",
+    "hi": "HESCOM"
+   },
+   "regions": {
+    "en": "Hubballi, Belagavi and Vijayapura",
+    "gu": "હુબ્બલ્લી, બેલગાવી અને વિજયપુરા",
+    "hi": "हुब्बल्ली, बेलगावी और विजयपुरा"
+   },
+   "states": {
+    "en": "Karnataka",
+    "gu": "કર્ણાટક",
+    "hi": "कर्नाटक"
+   },
+   "sources": {
+    "en": "Karnataka Electricity Regulatory Commission, tariff order",
+    "gu": "કર્ણાટક ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "कर्नाटक इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Hubli",
+    "Dharwad",
+    "Belgaum",
+    "Gadag",
+    "Haveri",
+    "Uttara Kannada",
+    "Karwar",
+    "Bagalkot",
+    "Bijapur"
+   ],
+   "effectiveFrom": "2026-05-01",
+   "sourceTitle": "KERC tariff order of 27 March 2025, rates of 2026-27, and the monthly FPPCA orders",
+   "sourceUrl": "https://hescom.karnataka.gov.in",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendarForAll",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "rate": 5.8
+      }
+     ],
+     "surchargePerUnit": 0.35,
+     "dutyOnEnergy": true,
+     "dutyPercent": 9
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 150
+     }
+    ],
+    "usualKw": 2,
+    "round": "quarter"
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": -0.14,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.12,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": -0.1,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.02,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": -0.11,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": -0.04,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0.35,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-05-01",
+     "perUnit": 0.41,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "fuelIsMonthly": true,
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: free units a month",
+     "gu": "ગૃહ જ્યોતિ: મહિનાના મફત યુનિટ",
+     "hi": "गृह ज्योति: महीने की मुफ़्त यूनिट"
+    },
+    "hint": {
+     "en": "Copy \"Entitlement Units\" from your bill. Fill this in only if the bill also has \"Gruha Jyothi Subsidy\" lines. Otherwise leave it empty.",
+     "gu": "બિલમાં \"Entitlement Units\" ની સામેનો નંબર લખો. બિલમાં \"Gruha Jyothi Subsidy\" ની લાઇન પણ હોય તો જ લખો. નહીં તો ખાલી રાખો.",
+     "hi": "बिल से \"Entitlement Units\" देखकर लिखें। बिल में \"Gruha Jyothi Subsidy\" की लाइनें भी हों, तभी लिखें। नहीं तो खाली छोड़ दें।"
+    },
+    "maxUnits": 200,
+    "asksUnits": true
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Add up the \"FY 25 True up Charges\" lines of your last bill, with their tax. Take off the lines with a minus.",
+     "gu": "છેલ્લા બિલમાંથી \"FY 25 True up Charges\" ની બધી લાઇનોનો સરવાળો કરીને લખો, તેના ટેક્સ સાથે. માઇનસવાળી રકમ બાદ કરો.",
+     "hi": "पिछले बिल की \"FY 25 True up Charges\" वाली लाइनों की रकम जोड़कर लिखें, उनके टैक्स के साथ। माइनस वाली रकम घटा दें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "If the highest load on your meter goes over the load on your bill, about ₹225 is added for each extra kW. This estimate leaves that out.",
+      "gu": "મીટરમાં નોંધાયેલો સૌથી વધારે લોડ, બિલમાં લખેલા લોડથી ઉપર જાય તો વધારાના દરેક kW ના આશરે ₹225 લાગે છે. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "मीटर में आया सबसे ज़्यादा लोड अगर बिल पर लिखे लोड से ऊपर जाए, तो हर एक्स्ट्रा kW के लगभग ₹225 लगते हैं। यह चार्ज इस अंदाज़े में नहीं गिना गया है।"
+     }
+    },
+    {
+     "text": {
+      "en": "These rates are from the official orders. We have not seen a bill of this company yet, so compare this estimate with yours.",
+      "gu": "આ ભાવ સરકારી ઓર્ડરમાંથી લીધા છે. આ કંપનીનું બિલ અમે હજી જોયું નથી, એટલે આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "ये रेट सरकारी ऑर्डर से लिए गए हैं। इस कंपनी का बिल हमने अभी तक नहीं देखा है, इसलिए इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "25 printed bills of BESCOM, February to November 2026",
+     "sourceText": "Tax is 9% of the energy charge alone"
+    }
+   }
+  },
+  {
+   "id": "gescom",
+   "names": {
+    "en": "GESCOM",
+    "gu": "GESCOM",
+    "hi": "GESCOM"
+   },
+   "regions": {
+    "en": "Kalaburagi, Ballari and Raichur",
+    "gu": "કલબુર્ગી, બલ્લારી અને રાયચૂર",
+    "hi": "कलबुर्गी, बल्लारी और रायचूर"
+   },
+   "states": {
+    "en": "Karnataka",
+    "gu": "કર્ણાટક",
+    "hi": "कर्नाटक"
+   },
+   "sources": {
+    "en": "Karnataka Electricity Regulatory Commission, tariff order",
+    "gu": "કર્ણાટક ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "कर्नाटक इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Gulbarga",
+    "Bellary",
+    "Bidar",
+    "Yadgir",
+    "Koppal",
+    "Vijayanagara"
+   ],
+   "effectiveFrom": "2026-05-01",
+   "sourceTitle": "KERC tariff order of 27 March 2025, rates of 2026-27, and the monthly FPPCA orders",
+   "sourceUrl": "https://gescom.karnataka.gov.in",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendarForAll",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "rate": 5.8
+      }
+     ],
+     "surchargePerUnit": 0.35,
+     "dutyOnEnergy": true,
+     "dutyPercent": 9
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 150
+     }
+    ],
+    "usualKw": 2,
+    "round": "quarter"
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": -0.17,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.05,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": -0.04,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": -0.23,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.02,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.02,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0.28,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-05-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "fuelIsMonthly": true,
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: free units a month",
+     "gu": "ગૃહ જ્યોતિ: મહિનાના મફત યુનિટ",
+     "hi": "गृह ज्योति: महीने की मुफ़्त यूनिट"
+    },
+    "hint": {
+     "en": "Copy \"Entitlement Units\" from your bill. Fill this in only if the bill also has \"Gruha Jyothi Subsidy\" lines. Otherwise leave it empty.",
+     "gu": "બિલમાં \"Entitlement Units\" ની સામેનો નંબર લખો. બિલમાં \"Gruha Jyothi Subsidy\" ની લાઇન પણ હોય તો જ લખો. નહીં તો ખાલી રાખો.",
+     "hi": "बिल से \"Entitlement Units\" देखकर लिखें। बिल में \"Gruha Jyothi Subsidy\" की लाइनें भी हों, तभी लिखें। नहीं तो खाली छोड़ दें।"
+    },
+    "maxUnits": 200,
+    "asksUnits": true
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Add up the \"FY 25 True up Charges\" lines of your last bill, with their tax. Take off the lines with a minus.",
+     "gu": "છેલ્લા બિલમાંથી \"FY 25 True up Charges\" ની બધી લાઇનોનો સરવાળો કરીને લખો, તેના ટેક્સ સાથે. માઇનસવાળી રકમ બાદ કરો.",
+     "hi": "पिछले बिल की \"FY 25 True up Charges\" वाली लाइनों की रकम जोड़कर लिखें, उनके टैक्स के साथ। माइनस वाली रकम घटा दें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "If the highest load on your meter goes over the load on your bill, about ₹225 is added for each extra kW. This estimate leaves that out.",
+      "gu": "મીટરમાં નોંધાયેલો સૌથી વધારે લોડ, બિલમાં લખેલા લોડથી ઉપર જાય તો વધારાના દરેક kW ના આશરે ₹225 લાગે છે. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "मीटर में आया सबसे ज़्यादा लोड अगर बिल पर लिखे लोड से ऊपर जाए, तो हर एक्स्ट्रा kW के लगभग ₹225 लगते हैं। यह चार्ज इस अंदाज़े में नहीं गिना गया है।"
+     }
+    },
+    {
+     "text": {
+      "en": "These rates are from the official orders. We have not seen a bill of this company yet, so compare this estimate with yours.",
+      "gu": "આ ભાવ સરકારી ઓર્ડરમાંથી લીધા છે. આ કંપનીનું બિલ અમે હજી જોયું નથી, એટલે આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "ये रेट सरकारी ऑर्डर से लिए गए हैं। इस कंपनी का बिल हमने अभी तक नहीं देखा है, इसलिए इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 0,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "25 printed bills of BESCOM, February to November 2026",
+     "sourceText": "Tax is 9% of the energy charge alone"
+    }
+   }
+  },
+  {
+   "id": "apspdcl",
+   "names": {
+    "en": "APSPDCL",
+    "gu": "APSPDCL",
+    "hi": "APSPDCL"
+   },
+   "regions": {
+    "en": "Tirupati, Nellore, Kurnool and Anantapur",
+    "gu": "તિરુપતિ, નેલ્લોર, કુર્નૂલ અને અનંતપુર",
+    "hi": "तिरुपति, नेल्लोर, कुरनूल और अनंतपुर"
+   },
+   "states": {
+    "en": "Andhra Pradesh",
+    "gu": "આંધ્ર પ્રદેશ",
+    "hi": "आंध्र प्रदेश"
+   },
+   "sources": {
+    "en": "Andhra Pradesh Electricity Regulatory Commission, tariff order",
+    "gu": "આંધ્ર પ્રદેશ ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "आंध्र प्रदेश इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Annamayya",
+    "Chittoor",
+    "Nandyal",
+    "Sri Satya Sai",
+    "Kadapa",
+    "YSR"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "APERC retail supply tariff order of 25 March 2026",
+   "sourceUrl": "https://aperc.gov.in/upload/RSTO_FY2026-27.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 30,
+       "rate": 1.9
+      },
+      {
+       "units": 45,
+       "rate": 3
+      },
+      {
+       "units": 50,
+       "rate": 4.5
+      },
+      {
+       "units": 100,
+       "rate": 6
+      },
+      {
+       "units": 175,
+       "rate": 8.75
+      },
+      {
+       "rate": 9.75
+      }
+     ],
+     "dutyPerUnit": 0.06,
+     "dutyPercent": 0
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 10
+     }
+    ],
+    "usualKw": 1,
+    "round": "up"
+   },
+   "service": {
+    "kind": "customer",
+    "steps": [
+     {
+      "upTo": 30,
+      "amount": 25
+     },
+     {
+      "upTo": 75,
+      "amount": 30
+     },
+     {
+      "upTo": 125,
+      "amount": 45
+     },
+     {
+      "upTo": 225,
+      "amount": 50
+     },
+     {
+      "amount": 55
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": 0.7173,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.405,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": 0.3957,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.396,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.405,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.4078,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    }
+   ],
+   "fuelBillsBack": 2,
+   "fuelIsMonthly": true,
+   "notes": [
+    {
+     "text": {
+      "en": "The fuel charge is taken on the units of your bill from two months before. Until the app knows that bill, it uses the units of this one.",
+      "gu": "ફ્યુઅલ ચાર્જ બે મહિના પહેલાંના બિલના યુનિટ પર લાગે છે. એપમાં એ બિલ ન હોય ત્યાં સુધી આ બિલના યુનિટ ગણાય છે.",
+      "hi": "फ़्यूल चार्ज दो महीने पहले के बिल की यूनिट पर लगता है। जब तक ऐप में वह बिल नहीं है, इसी बिल की यूनिट गिनी जाती हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "Some homes get free units, for example weavers and SC/ST families. This estimate does not count them.",
+      "gu": "અમુક ઘરોને મફત યુનિટ મળે છે, જેમ કે વણકર અને SC/ST પરિવારો. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "कुछ घरों को मुफ़्त यूनिट मिलती हैं, जैसे बुनकर और SC/ST परिवार। इस अंदाज़े में वे नहीं गिनी गई हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.09,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "G.O.Ms. 7 of 2022, and a printed bill of July 2023",
+     "sourceText": "6 paise on each unit"
+    }
+   }
+  },
+  {
+   "id": "apcpdcl",
+   "names": {
+    "en": "APCPDCL",
+    "gu": "APCPDCL",
+    "hi": "APCPDCL"
+   },
+   "regions": {
+    "en": "Vijayawada, Guntur and Ongole",
+    "gu": "વિજયવાડા, ગુંટુર અને ઓંગોલ",
+    "hi": "विजयवाड़ा, गुंटूर और ओंगोल"
+   },
+   "states": {
+    "en": "Andhra Pradesh",
+    "gu": "આંધ્ર પ્રદેશ",
+    "hi": "आंध्र प्रदेश"
+   },
+   "sources": {
+    "en": "Andhra Pradesh Electricity Regulatory Commission, tariff order",
+    "gu": "આંધ્ર પ્રદેશ ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "आंध्र प्रदेश इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "NTR",
+    "Krishna",
+    "Palnadu",
+    "Bapatla",
+    "Prakasam",
+    "Markapuram",
+    "Amaravati"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "APERC retail supply tariff order of 25 March 2026",
+   "sourceUrl": "https://aperc.gov.in/upload/RSTO_FY2026-27.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 30,
+       "rate": 1.9
+      },
+      {
+       "units": 45,
+       "rate": 3
+      },
+      {
+       "units": 50,
+       "rate": 4.5
+      },
+      {
+       "units": 100,
+       "rate": 6
+      },
+      {
+       "units": 175,
+       "rate": 8.75
+      },
+      {
+       "rate": 9.75
+      }
+     ],
+     "dutyPerUnit": 0.06,
+     "dutyPercent": 0
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 10
+     }
+    ],
+    "usualKw": 1,
+    "round": "up"
+   },
+   "service": {
+    "kind": "customer",
+    "steps": [
+     {
+      "upTo": 30,
+      "amount": 25
+     },
+     {
+      "upTo": 75,
+      "amount": 30
+     },
+     {
+      "upTo": 125,
+      "amount": 45
+     },
+     {
+      "upTo": 225,
+      "amount": 50
+     },
+     {
+      "amount": 55
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": 0.7218,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.3868,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": 0.3938,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.4001,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.4026,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.4047,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "fuelBillsBack": 2,
+   "fuelIsMonthly": true,
+   "notes": [
+    {
+     "text": {
+      "en": "The fuel charge is taken on the units of your bill from two months before. Until the app knows that bill, it uses the units of this one.",
+      "gu": "ફ્યુઅલ ચાર્જ બે મહિના પહેલાંના બિલના યુનિટ પર લાગે છે. એપમાં એ બિલ ન હોય ત્યાં સુધી આ બિલના યુનિટ ગણાય છે.",
+      "hi": "फ़्यूल चार्ज दो महीने पहले के बिल की यूनिट पर लगता है। जब तक ऐप में वह बिल नहीं है, इसी बिल की यूनिट गिनी जाती हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "Some homes get free units, for example weavers and SC/ST families. This estimate does not count them.",
+      "gu": "અમુક ઘરોને મફત યુનિટ મળે છે, જેમ કે વણકર અને SC/ST પરિવારો. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "कुछ घरों को मुफ़्त यूनिट मिलती हैं, जैसे बुनकर और SC/ST परिवार। इस अंदाज़े में वे नहीं गिनी गई हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.09,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "G.O.Ms. 7 of 2022, and a printed bill of July 2023",
+     "sourceText": "6 paise on each unit"
+    }
+   }
+  },
+  {
+   "id": "apepdcl",
+   "names": {
+    "en": "APEPDCL",
+    "gu": "APEPDCL",
+    "hi": "APEPDCL"
+   },
+   "regions": {
+    "en": "Visakhapatnam, Kakinada and Eluru",
+    "gu": "વિશાખાપટ્ટનમ, કાકીનાડા અને એલુરુ",
+    "hi": "विशाखापत्तनम, काकीनाडा और एलुरु"
+   },
+   "states": {
+    "en": "Andhra Pradesh",
+    "gu": "આંધ્ર પ્રદેશ",
+    "hi": "आंध्र प्रदेश"
+   },
+   "sources": {
+    "en": "Andhra Pradesh Electricity Regulatory Commission, tariff order",
+    "gu": "આંધ્ર પ્રદેશ ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "आंध्र प्रदेश इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "Vizag",
+    "Srikakulam",
+    "Vizianagaram",
+    "Parvathipuram Manyam",
+    "Anakapalli",
+    "Alluri",
+    "Rajahmundry",
+    "East Godavari",
+    "Konaseema",
+    "West Godavari"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "APERC retail supply tariff order of 25 March 2026",
+   "sourceUrl": "https://aperc.gov.in/upload/RSTO_FY2026-27.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "reviewBy": "2027-01-31",
+   "defaultBillingMonths": 1,
+   "monthRule": "full",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "slabs": [
+      {
+       "units": 30,
+       "rate": 1.9
+      },
+      {
+       "units": 45,
+       "rate": 3
+      },
+      {
+       "units": 50,
+       "rate": 4.5
+      },
+      {
+       "units": 100,
+       "rate": 6
+      },
+      {
+       "units": 175,
+       "rate": 8.75
+      },
+      {
+       "rate": 9.75
+      }
+     ],
+     "dutyPerUnit": 0.06,
+     "dutyPercent": 0
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "amount": 10
+     }
+    ],
+    "usualKw": 1,
+    "round": "up"
+   },
+   "service": {
+    "kind": "customer",
+    "steps": [
+     {
+      "upTo": 30,
+      "amount": 25
+     },
+     {
+      "upTo": 75,
+      "amount": 30
+     },
+     {
+      "upTo": 125,
+      "amount": 45
+     },
+     {
+      "upTo": 225,
+      "amount": 50
+     },
+     {
+      "amount": 55
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-12-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-11-01",
+     "perUnit": 0.404,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-10-01",
+     "perUnit": 0.3961,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-09-01",
+     "perUnit": 0.408,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-08-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-07-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-06-01",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    },
+    {
+     "from": "2026-04-01",
+     "perUnit": 0.4,
+     "percent": 0,
+     "verified": false,
+     "seenOnBill": false
+    }
+   ],
+   "fuelBillsBack": 2,
+   "fuelIsMonthly": true,
+   "notes": [
+    {
+     "text": {
+      "en": "The fuel charge is taken on the units of your bill from two months before. Until the app knows that bill, it uses the units of this one.",
+      "gu": "ફ્યુઅલ ચાર્જ બે મહિના પહેલાંના બિલના યુનિટ પર લાગે છે. એપમાં એ બિલ ન હોય ત્યાં સુધી આ બિલના યુનિટ ગણાય છે.",
+      "hi": "फ़्यूल चार्ज दो महीने पहले के बिल की यूनिट पर लगता है। जब तक ऐप में वह बिल नहीं है, इसी बिल की यूनिट गिनी जाती हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "Some homes get free units, for example weavers and SC/ST families. This estimate does not count them.",
+      "gu": "અમુક ઘરોને મફત યુનિટ મળે છે, જેમ કે વણકર અને SC/ST પરિવારો. આ અંદાજમાં એ ગણ્યા નથી.",
+      "hi": "कुछ घरों को मुफ़्त यूनिट मिलती हैं, जैसे बुनकर और SC/ST परिवार। इस अंदाज़े में वे नहीं गिनी गई हैं।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.09,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "G.O.Ms. 7 of 2022, and a printed bill of July 2023",
+     "sourceText": "6 paise on each unit"
+    }
+   }
+  },
+  {
+   "id": "tgspdcl",
+   "names": {
+    "en": "TGSPDCL",
+    "gu": "TGSPDCL",
+    "hi": "TGSPDCL"
+   },
+   "regions": {
+    "en": "Hyderabad and south Telangana",
+    "gu": "હૈદરાબાદ અને દક્ષિણ તેલંગાણા",
+    "hi": "हैदराबाद और दक्षिण तेलंगाना"
+   },
+   "states": {
+    "en": "Telangana",
+    "gu": "તેલંગાણા",
+    "hi": "तेलंगाना"
+   },
+   "sources": {
+    "en": "Telangana Electricity Regulatory Commission, tariff order",
+    "gu": "તેલંગાણા ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "तेलंगाना इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "TSSPDCL",
+    "Secunderabad",
+    "Rangareddy",
+    "Medchal",
+    "Malkajgiri",
+    "Vikarabad",
+    "Sangareddy",
+    "Medak",
+    "Siddipet",
+    "Mahabubnagar",
+    "Narayanpet",
+    "Nagarkurnool",
+    "Wanaparthy",
+    "Gadwal",
+    "Nalgonda",
+    "Suryapet",
+    "Yadadri"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "TGERC retail supply tariff order of 30 March 2026",
+   "sourceUrl": "https://www.tgerc.telangana.gov.in/file_upload/uploads/Tariff%20Orders/Current%20Year%20Orders/2026/RST%20Order%20FY%202026-27.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendar",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "bands": [
+      {
+       "maxUnits": 100,
+       "slabs": [
+        {
+         "units": 50,
+         "rate": 1.95
+        },
+        {
+         "rate": 3.1
+        }
+       ]
+      },
+      {
+       "maxUnits": 200,
+       "slabs": [
+        {
+         "units": 100,
+         "rate": 3.4
+        },
+        {
+         "rate": 4.8
+        }
+       ]
+      },
+      {
+       "slabs": [
+        {
+         "units": 200,
+         "rate": 5.1
+        },
+        {
+         "units": 100,
+         "rate": 7.7
+        },
+        {
+         "units": 100,
+         "rate": 9
+        },
+        {
+         "units": 400,
+         "rate": 9.5
+        },
+        {
+         "rate": 10
+        }
+       ]
+      }
+     ],
+     "dutyPerUnit": 0.06,
+     "dutyPercent": 0
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "upTo": 800,
+      "amount": 10
+     },
+     {
+      "amount": 50
+     }
+    ],
+    "usualKw": 1
+   },
+   "service": {
+    "kind": "customer",
+    "steps": [
+     {
+      "upTo": 50,
+      "amount": 40
+     },
+     {
+      "upTo": 100,
+      "amount": 70
+     },
+     {
+      "upTo": 200,
+      "amount": 90
+     },
+     {
+      "upTo": 300,
+      "amount": 100
+     },
+     {
+      "upTo": 400,
+      "amount": 120
+     },
+     {
+      "upTo": 800,
+      "amount": 140
+     },
+     {
+      "amount": 160
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-04-01",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: no bill up to 200 units",
+     "gu": "ગૃહ જ્યોતિ: 200 યુનિટ સુધી બિલ ઝીરો",
+     "hi": "गृह ज्योति: 200 यूनिट तक बिल ज़ीरो"
+    },
+    "hint": {
+     "en": "Only if your home has applied for it and gets a zero bill.",
+     "gu": "અરજી કરી હોય અને બિલ ઝીરો આવતું હોય તો જ ચાલુ કરો.",
+     "hi": "तभी चालू करें जब आपने आवेदन किया हो और बिल ज़ीरो आता हो।"
+    },
+    "maxUnits": 200
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Bills have this line since November 2026, and it is different for every home. Copy it from your last bill.",
+     "gu": "નવેમ્બર 2026 થી બિલમાં આ લાઇન આવે છે, અને દરેક ઘરની રકમ જુદી હોય છે. છેલ્લા બિલમાંથી લખો.",
+     "hi": "नवंबर 2026 से बिल में यह लाइन आती है, और हर घर की रकम अलग होती है। पिछले बिल से देखकर लिखें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "The limits of 100 and 200 units go down a little when the bill covers fewer days. Stay a few units below them.",
+      "gu": "બિલ ઓછા દિવસનું હોય તો 100 અને 200 યુનિટની લિમિટ થોડી ઘટે છે. લિમિટથી થોડા યુનિટ ઓછા વાપરો.",
+      "hi": "बिल कम दिनों का हो तो 100 और 200 यूनिट की लिमिट थोड़ी घट जाती है। लिमिट से कुछ यूनिट कम इस्तेमाल करें।"
+     },
+     "solar": false
+    },
+    {
+     "text": {
+      "en": "The company can charge for the highest load on your meter instead of the load on your bill. Then the fixed charge is a little higher.",
+      "gu": "કંપની બિલમાં લખેલા લોડને બદલે મીટરમાં નોંધાયેલો સૌથી વધારે લોડ ગણી શકે. ત્યારે ફિક્સ ચાર્જ થોડો વધારે આવે છે.",
+      "hi": "कंपनी बिल पर लिखे लोड के बजाय मीटर में आया सबसे ज़्यादा लोड गिन सकती है। तब फ़िक्स चार्ज थोड़ा ज़्यादा आता है।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.57,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Electricity Duty Act 1939",
+     "sourceText": "a duty calculated at the rate of six paise per unit of energy"
+    }
+   }
+  },
+  {
+   "id": "tgnpdcl",
+   "names": {
+    "en": "TGNPDCL",
+    "gu": "TGNPDCL",
+    "hi": "TGNPDCL"
+   },
+   "regions": {
+    "en": "Warangal and north Telangana",
+    "gu": "વારંગલ અને ઉત્તર તેલંગાણા",
+    "hi": "वारंगल और उत्तर तेलंगाना"
+   },
+   "states": {
+    "en": "Telangana",
+    "gu": "તેલંગાણા",
+    "hi": "तेलंगाना"
+   },
+   "sources": {
+    "en": "Telangana Electricity Regulatory Commission, tariff order",
+    "gu": "તેલંગાણા ઇલેક્ટ્રિસિટી રેગ્યુલેટરી કમિશન, ભાવનો ઓર્ડર",
+    "hi": "तेलंगाना इलेक्ट्रिसिटी रेगुलेटरी कमीशन, रेट का ऑर्डर"
+   },
+   "aliases": [
+    "TSNPDCL",
+    "Hanamkonda",
+    "Khammam",
+    "Karimnagar",
+    "Nizamabad",
+    "Adilabad",
+    "Sircilla"
+   ],
+   "effectiveFrom": "2026-04-01",
+   "sourceTitle": "TGERC retail supply tariff order of 30 March 2026",
+   "sourceUrl": "https://www.tgerc.telangana.gov.in/file_upload/uploads/Tariff%20Orders/Current%20Year%20Orders/2026/RST%20Order%20FY%202026-27.pdf",
+   "verified": true,
+   "checkedOn": "2026-12-29",
+   "defaultBillingMonths": 1,
+   "monthRule": "calendar",
+   "plans": [
+    {
+     "area": null,
+     "meter": "normal",
+     "bands": [
+      {
+       "maxUnits": 100,
+       "slabs": [
+        {
+         "units": 50,
+         "rate": 1.95
+        },
+        {
+         "rate": 3.1
+        }
+       ]
+      },
+      {
+       "maxUnits": 200,
+       "slabs": [
+        {
+         "units": 100,
+         "rate": 3.4
+        },
+        {
+         "rate": 4.8
+        }
+       ]
+      },
+      {
+       "slabs": [
+        {
+         "units": 200,
+         "rate": 5.1
+        },
+        {
+         "units": 100,
+         "rate": 7.7
+        },
+        {
+         "units": 100,
+         "rate": 9
+        },
+        {
+         "units": 400,
+         "rate": 9.5
+        },
+        {
+         "rate": 10
+        }
+       ]
+      }
+     ],
+     "dutyPerUnit": 0.06,
+     "dutyPercent": 0
+    }
+   ],
+   "fixed": {
+    "by": "kw",
+    "perKw": [
+     {
+      "upTo": 800,
+      "amount": 10
+     },
+     {
+      "amount": 50
+     }
+    ],
+    "usualKw": 1
+   },
+   "service": {
+    "kind": "customer",
+    "steps": [
+     {
+      "upTo": 50,
+      "amount": 40
+     },
+     {
+      "upTo": 100,
+      "amount": 70
+     },
+     {
+      "upTo": 200,
+      "amount": 90
+     },
+     {
+      "upTo": 300,
+      "amount": 100
+     },
+     {
+      "upTo": 400,
+      "amount": 120
+     },
+     {
+      "upTo": 800,
+      "amount": 140
+     },
+     {
+      "amount": 160
+     }
+    ]
+   },
+   "fuel": [
+    {
+     "from": "2026-04-01",
+     "perUnit": 0,
+     "percent": 0,
+     "verified": true,
+     "seenOnBill": false
+    }
+   ],
+   "scheme": {
+    "label": {
+     "en": "Gruha Jyothi: no bill up to 200 units",
+     "gu": "ગૃહ જ્યોતિ: 200 યુનિટ સુધી બિલ ઝીરો",
+     "hi": "गृह ज्योति: 200 यूनिट तक बिल ज़ीरो"
+    },
+    "hint": {
+     "en": "Only if your home has applied for it and gets a zero bill.",
+     "gu": "અરજી કરી હોય અને બિલ ઝીરો આવતું હોય તો જ ચાલુ કરો.",
+     "hi": "तभी चालू करें जब आपने आवेदन किया हो और बिल ज़ीरो आता हो।"
+    },
+    "maxUnits": 200
+   },
+   "ownCharge": {
+    "label": {
+     "en": "True-up charge a month (₹)",
+     "gu": "મહિનાનો True-up ચાર્જ (₹)",
+     "hi": "महीने का True-up चार्ज (₹)"
+    },
+    "hint": {
+     "en": "Bills have this line since November 2026, and it is different for every home. Copy it from your last bill.",
+     "gu": "નવેમ્બર 2026 થી બિલમાં આ લાઇન આવે છે, અને દરેક ઘરની રકમ જુદી હોય છે. છેલ્લા બિલમાંથી લખો.",
+     "hi": "नवंबर 2026 से बिल में यह लाइन आती है, और हर घर की रकम अलग होती है। पिछले बिल से देखकर लिखें।"
+    }
+   },
+   "notes": [
+    {
+     "text": {
+      "en": "The limits of 100 and 200 units go down a little when the bill covers fewer days. Stay a few units below them.",
+      "gu": "બિલ ઓછા દિવસનું હોય તો 100 અને 200 યુનિટની લિમિટ થોડી ઘટે છે. લિમિટથી થોડા યુનિટ ઓછા વાપરો.",
+      "hi": "बिल कम दिनों का हो तो 100 और 200 यूनिट की लिमिट थोड़ी घट जाती है। लिमिट से कुछ यूनिट कम इस्तेमाल करें।"
+     },
+     "solar": false
+    },
+    {
+     "text": {
+      "en": "The company can charge for the highest load on your meter instead of the load on your bill. Then the fixed charge is a little higher.",
+      "gu": "કંપની બિલમાં લખેલા લોડને બદલે મીટરમાં નોંધાયેલો સૌથી વધારે લોડ ગણી શકે. ત્યારે ફિક્સ ચાર્જ થોડો વધારે આવે છે.",
+      "hi": "कंपनी बिल पर लिखे लोड के बजाय मीटर में आया सबसे ज़्यादा लोड गिन सकती है। तब फ़िक्स चार्ज थोड़ा ज़्यादा आता है।"
+     }
+    },
+    {
+     "text": {
+      "en": "We have not seen the bill of a solar home here yet. Compare this estimate with your bill.",
+      "gu": "અહીંના સોલારવાળા ઘરનું બિલ અમે હજી જોયું નથી. આ અંદાજ તમારા બિલ સાથે સરખાવી જુઓ.",
+      "hi": "यहां के किसी सोलर वाले घर का बिल हमने अभी तक नहीं देखा है। इस अंदाज़े को अपने बिल से मिलाकर देखें।"
+     },
+     "solar": true
+    }
+   ],
+   "solar": {
+    "surplusRate": 2.57,
+    "years": 0
+   },
+   "sums": {
+    "duty": {
+     "verified": true,
+     "sourceTitle": "Electricity Duty Act 1939",
+     "sourceText": "a duty calculated at the rate of six paise per unit of energy"
+    }
+   }
+  }
+ ]
+}
